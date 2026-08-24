@@ -1,0 +1,1107 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]: "Free Delivery On All Orders • Flat 5% Off — Code: FLAT05"
+    - navigation "Main navigation" [ref=e4]:
+      - generic [ref=e6]:
+        - link "Sampradan Home" [ref=e7] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e8]: Sampradan
+          - generic [ref=e9]: Bridal & Wedding
+        - generic [ref=e10]:
+          - link "Home" [ref=e11] [cursor=pointer]:
+            - /url: /
+          - link "Mukut" [ref=e12] [cursor=pointer]:
+            - /url: /collections/mukut
+          - link "Topor" [ref=e13] [cursor=pointer]:
+            - /url: /collections/topor
+          - link "Gachkouto" [ref=e14] [cursor=pointer]:
+            - /url: /collections/gachkouto
+          - link "Punya Kulo" [ref=e15] [cursor=pointer]:
+            - /url: /collections/punya-kulo
+          - link "Borondala" [ref=e16] [cursor=pointer]:
+            - /url: /collections/borondala
+          - link "Panpata" [ref=e17] [cursor=pointer]:
+            - /url: /collections/panpata
+          - link "Vivaah Essentials" [ref=e18] [cursor=pointer]:
+            - /url: /collections/vivaah-essentials
+        - generic [ref=e19]:
+          - button "Search" [ref=e20]
+          - link "Wishlist (0 items)" [ref=e23] [cursor=pointer]:
+            - /url: /wishlist
+          - button "Shopping cart (0 items)" [ref=e26]
+          - link "Book Now" [ref=e29] [cursor=pointer]:
+            - /url: https://wa.me/919339414144
+  - main [ref=e32]:
+    - region "Featured collections" [ref=e33]:
+      - generic [ref=e36]:
+        - paragraph [ref=e37]: ॥ সম্প্রদান ॥
+        - heading "Her Day, Her Mukut" [level=1] [ref=e38]
+        - paragraph [ref=e39]: Handcrafted crowns for the Bengali bride — tradition in every detail.
+        - link "Shop Mukut" [ref=e41] [cursor=pointer]:
+          - /url: /collections/mukut
+      - generic:
+        - generic:
+          - paragraph: ॥ সম্প্রদান ॥
+          - heading [level=1]: Vivaah Essentials
+          - paragraph: Topor, Gachkouto, Punya Kulo & more — everything for your wedding.
+          - generic:
+            - link:
+              - /url: /collections/vivaah-essentials
+              - text: Explore Collection
+      - generic [ref=e42]:
+        - button "Go to slide 1" [ref=e43]
+        - button "Go to slide 2" [ref=e44]
+    - generic [ref=e46]:
+      - generic [ref=e47]:
+        - paragraph [ref=e48]: 50K+
+        - paragraph [ref=e49]: People Trust Us
+      - generic [ref=e50]:
+        - paragraph [ref=e51]: Free
+        - paragraph [ref=e52]: Delivery For All Orders
+      - generic [ref=e53]:
+        - paragraph [ref=e54]: 1000+
+        - paragraph [ref=e55]: Verified Skilled Artists
+    - generic [ref=e58]:
+      - link "Traditional" [ref=e59] [cursor=pointer]:
+        - /url: /collections/traditional
+      - link "Jewelry" [ref=e60] [cursor=pointer]:
+        - /url: /collections/jewelry
+      - link "Wedding" [ref=e61] [cursor=pointer]:
+        - /url: /collections/wedding
+      - link "Accessories" [ref=e62] [cursor=pointer]:
+        - /url: /collections/accessories
+      - link "Celebration" [ref=e63] [cursor=pointer]:
+        - /url: /collections/celebration
+      - link "Decor" [ref=e64] [cursor=pointer]:
+        - /url: /collections/decor
+      - link "Exclusive" [ref=e65] [cursor=pointer]:
+        - /url: /collections/exclusive
+    - generic [ref=e66]:
+      - heading "Our Best Selection" [level=2] [ref=e68]
+      - generic [ref=e69]:
+        - generic [ref=e70]:
+          - button "bestseller" [pressed] [ref=e71]
+          - button "trending" [ref=e72]
+        - generic [ref=e73]:
+          - generic [ref=e74]:
+            - generic [ref=e75]:
+              - link "View Royal Classic Bridal Crown":
+                - /url: /products/royal-classic-bridal-crown
+                - img "Royal Classic Bridal Crown"
+                - generic [ref=e76] [cursor=pointer]:
+                  - generic [ref=e77]: Best Seller
+                  - generic [ref=e78]: 26% OFF
+                - button "Add to wishlist" [ref=e79]
+              - link "Quick View" [ref=e83] [cursor=pointer]:
+                - /url: /products/royal-classic-bridal-crown
+            - generic [ref=e84]:
+              - paragraph [ref=e85]: mukut
+              - link [ref=e86] [cursor=pointer]:
+                - /url: /products/royal-classic-bridal-crown
+                - heading "Royal Classic Bridal Crown" [level=3] [ref=e87]
+              - generic [ref=e89]:
+                - generic [ref=e92]: "4.9"
+                - generic [ref=e93]: (31)
+              - generic [ref=e94]:
+                - generic [ref=e95]: ₹749
+                - generic [ref=e96]: ₹999
+              - button "Add Royal Classic Bridal Crown to cart" [ref=e98]: Add to Cart
+          - generic [ref=e99]:
+            - generic [ref=e100]:
+              - link "View SonaRashi – Golden Elegance Briddhi Mukut":
+                - /url: /products/sonarashi-golden-elegance-in-miniature
+                - img "SonaRashi – Golden Elegance Briddhi Mukut"
+                - generic [ref=e101] [cursor=pointer]:
+                  - generic [ref=e102]: Best Seller
+                  - generic [ref=e103]: 43% OFF
+                - button "Add to wishlist" [ref=e104]
+              - link "Quick View" [ref=e108] [cursor=pointer]:
+                - /url: /products/sonarashi-golden-elegance-in-miniature
+            - generic [ref=e109]:
+              - paragraph [ref=e110]: mukut
+              - link [ref=e111] [cursor=pointer]:
+                - /url: /products/sonarashi-golden-elegance-in-miniature
+                - heading "SonaRashi – Golden Elegance Briddhi Mukut" [level=3] [ref=e112]
+              - generic [ref=e114]:
+                - generic [ref=e117]: "4.6"
+                - generic [ref=e118]: (21)
+              - generic [ref=e119]:
+                - generic [ref=e120]: ₹399
+                - generic [ref=e121]: ₹699
+              - button "Add SonaRashi – Golden Elegance Briddhi Mukut to cart" [ref=e123]: Add to Cart
+          - generic [ref=e124]:
+            - generic [ref=e125]:
+              - link "View Regal Sholapith Topor for Groom (14 inch X 24 inch)":
+                - /url: /products/regal-sholapith-topor-for-groom
+                - img "Regal Sholapith Topor for Groom (14 inch X 24 inch)"
+                - generic [ref=e126] [cursor=pointer]:
+                  - generic [ref=e127]: Best Seller
+                  - generic [ref=e128]: 21% OFF
+                - button "Add to wishlist" [ref=e129]
+              - link "Quick View" [ref=e133] [cursor=pointer]:
+                - /url: /products/regal-sholapith-topor-for-groom
+            - generic [ref=e134]:
+              - paragraph [ref=e135]: topor
+              - link [ref=e136] [cursor=pointer]:
+                - /url: /products/regal-sholapith-topor-for-groom
+                - heading "Regal Sholapith Topor for Groom (14 inch X 24 inch)" [level=3] [ref=e137]
+              - generic [ref=e139]:
+                - generic [ref=e142]: "5.0"
+                - generic [ref=e143]: (24)
+              - generic [ref=e144]:
+                - generic [ref=e145]: ₹1,349
+                - generic [ref=e146]: ₹1,699
+              - button "Add Regal Sholapith Topor for Groom (14 inch X 24 inch) to cart" [ref=e148]: Add to Cart
+          - generic [ref=e149]:
+            - generic [ref=e150]:
+              - link "View Classic Handcrafted Bengali Topor (14 inch X 24 inch)":
+                - /url: /products/classic-handcrafted-bengali-topor
+                - img "Classic Handcrafted Bengali Topor (14 inch X 24 inch)"
+                - generic [ref=e151] [cursor=pointer]:
+                  - generic [ref=e152]: Best Seller
+                  - generic [ref=e153]: 20% OFF
+                - button "Add to wishlist" [ref=e154]
+              - link "Quick View" [ref=e158] [cursor=pointer]:
+                - /url: /products/classic-handcrafted-bengali-topor
+            - generic [ref=e159]:
+              - paragraph [ref=e160]: topor
+              - link [ref=e161] [cursor=pointer]:
+                - /url: /products/classic-handcrafted-bengali-topor
+                - heading "Classic Handcrafted Bengali Topor (14 inch X 24 inch)" [level=3] [ref=e162]
+              - generic [ref=e164]:
+                - generic [ref=e167]: "4.9"
+                - generic [ref=e168]: (27)
+              - generic [ref=e169]:
+                - generic [ref=e170]: ₹1,199
+                - generic [ref=e171]: ₹1,499
+              - button "Add Classic Handcrafted Bengali Topor (14 inch X 24 inch) to cart" [ref=e173]: Add to Cart
+          - generic [ref=e174]:
+            - generic [ref=e175]:
+              - link "View Shubho Bibaho Gachkouto – Wedding Essential":
+                - /url: /products/shubho-bibaho-gachkouto-wedding-essential
+                - img "Shubho Bibaho Gachkouto – Wedding Essential"
+                - generic [ref=e176] [cursor=pointer]:
+                  - generic [ref=e177]: Best Seller
+                  - generic [ref=e178]: 13% OFF
+                - button "Add to wishlist" [ref=e179]
+              - link "Quick View" [ref=e183] [cursor=pointer]:
+                - /url: /products/shubho-bibaho-gachkouto-wedding-essential
+            - generic [ref=e184]:
+              - paragraph [ref=e185]: gachkouto
+              - link [ref=e186] [cursor=pointer]:
+                - /url: /products/shubho-bibaho-gachkouto-wedding-essential
+                - heading "Shubho Bibaho Gachkouto – Wedding Essential" [level=3] [ref=e187]
+              - generic [ref=e189]:
+                - generic [ref=e192]: "4.9"
+                - generic [ref=e193]: (22)
+              - generic [ref=e194]:
+                - generic [ref=e195]: ₹879
+                - generic [ref=e196]: ₹999
+              - button "Add Shubho Bibaho Gachkouto – Wedding Essential to cart" [ref=e198]: Add to Cart
+          - generic [ref=e199]:
+            - generic [ref=e200]:
+              - link "View Handcrafted Green Leaf Kalka Gachkouto":
+                - /url: /products/handcrafted-green-leaf-kalka-gachkouto
+                - img "Handcrafted Green Leaf Kalka Gachkouto"
+                - generic [ref=e201] [cursor=pointer]:
+                  - generic [ref=e202]: Best Seller
+                  - generic [ref=e203]: 4% OFF
+                - button "Add to wishlist" [ref=e204]
+              - link "Quick View" [ref=e208] [cursor=pointer]:
+                - /url: /products/handcrafted-green-leaf-kalka-gachkouto
+            - generic [ref=e209]:
+              - paragraph [ref=e210]: gachkouto
+              - link [ref=e211] [cursor=pointer]:
+                - /url: /products/handcrafted-green-leaf-kalka-gachkouto
+                - heading "Handcrafted Green Leaf Kalka Gachkouto" [level=3] [ref=e212]
+              - generic [ref=e214]:
+                - generic [ref=e217]: "5.0"
+                - generic [ref=e218]: (9)
+              - generic [ref=e219]:
+                - generic [ref=e220]: ₹579
+                - generic [ref=e221]: ₹599
+              - button "Add Handcrafted Green Leaf Kalka Gachkouto to cart" [ref=e223]: Add to Cart
+          - generic [ref=e224]:
+            - generic [ref=e225]:
+              - link "View Traditional Punya Kulo with Red Border":
+                - /url: /products/traditional-punya-kulo-red-border
+                - img "Traditional Punya Kulo with Red Border"
+                - generic [ref=e226] [cursor=pointer]:
+                  - generic [ref=e227]: Best Seller
+                  - generic [ref=e228]: 21% OFF
+                - button "Add to wishlist" [ref=e229]
+              - link "Quick View" [ref=e233] [cursor=pointer]:
+                - /url: /products/traditional-punya-kulo-red-border
+            - generic [ref=e234]:
+              - paragraph [ref=e235]: punya-kulo
+              - link [ref=e236] [cursor=pointer]:
+                - /url: /products/traditional-punya-kulo-red-border
+                - heading "Traditional Punya Kulo with Red Border" [level=3] [ref=e237]
+              - generic [ref=e239]:
+                - generic [ref=e242]: "4.7"
+                - generic [ref=e243]: (14)
+              - generic [ref=e244]:
+                - generic [ref=e245]: ₹549
+                - generic [ref=e246]: ₹699
+              - button "Add Traditional Punya Kulo with Red Border to cart" [ref=e248]: Add to Cart
+          - generic [ref=e249]:
+            - generic [ref=e250]:
+              - link "View Traditional Borondala Set":
+                - /url: /products/traditional-borondala-set
+                - img "Traditional Borondala Set"
+                - generic [ref=e251] [cursor=pointer]:
+                  - generic [ref=e252]: Best Seller
+                  - generic [ref=e253]: 22% OFF
+                - button "Add to wishlist" [ref=e254]
+              - link "Quick View" [ref=e258] [cursor=pointer]:
+                - /url: /products/traditional-borondala-set
+            - generic [ref=e259]:
+              - paragraph [ref=e260]: borondala
+              - link [ref=e261] [cursor=pointer]:
+                - /url: /products/traditional-borondala-set
+                - heading "Traditional Borondala Set" [level=3] [ref=e262]
+              - generic [ref=e264]:
+                - generic [ref=e267]: "4.8"
+                - generic [ref=e268]: (13)
+              - generic [ref=e269]:
+                - generic [ref=e270]: ₹1,249
+                - generic [ref=e271]: ₹1,599
+              - button "Add Traditional Borondala Set to cart" [ref=e273]: Add to Cart
+      - link "View More" [ref=e275] [cursor=pointer]:
+        - /url: /collections/bestseller
+    - generic [ref=e277]:
+      - heading "#ReelSeDilTak" [level=2] [ref=e278]
+      - generic [ref=e279]:
+        - link "Mukut Mukut Shop Now" [ref=e280] [cursor=pointer]:
+          - /url: /collections/mukut
+          - img "Mukut" [ref=e281]
+          - generic [ref=e283]: Mukut
+          - generic [ref=e284]: Shop Now
+        - link "Panpata Panpata Shop Now" [ref=e285] [cursor=pointer]:
+          - /url: /collections/panpata
+          - img "Panpata" [ref=e286]
+          - generic [ref=e288]: Panpata
+          - generic [ref=e289]: Shop Now
+        - link "Gachkouto Gachkouto Shop Now" [ref=e290] [cursor=pointer]:
+          - /url: /collections/gachkouto
+          - img "Gachkouto" [ref=e291]
+          - generic [ref=e293]: Gachkouto
+          - generic [ref=e294]: Shop Now
+        - link "Vivaah Essentials Vivaah Essentials Shop Now" [ref=e295] [cursor=pointer]:
+          - /url: /collections/vivaah-essentials
+          - img "Vivaah Essentials" [ref=e296]
+          - generic [ref=e298]: Vivaah Essentials
+          - generic [ref=e299]: Shop Now
+        - link "Punya Kulo Punya Kulo Shop Now" [ref=e300] [cursor=pointer]:
+          - /url: /collections/punya-kulo
+          - img "Punya Kulo" [ref=e301]
+          - generic [ref=e303]: Punya Kulo
+          - generic [ref=e304]: Shop Now
+    - generic [ref=e305]:
+      - heading "Everything for Your Wedding" [level=2] [ref=e306]
+      - list [ref=e307]:
+        - listitem [ref=e308]:
+          - link [ref=e309] [cursor=pointer]:
+            - /url: /collections/mukut
+            - img "Bride's Mukut" [ref=e310]
+            - generic [ref=e312]:
+              - paragraph [ref=e313]: The Crown of a Bengali Bride
+              - separator [ref=e314]
+              - paragraph [ref=e315]: Bride's Mukut
+        - listitem [ref=e316]:
+          - link [ref=e317] [cursor=pointer]:
+            - /url: /collections/topor
+            - img "Groom's Topor" [ref=e318]
+            - generic [ref=e320]:
+              - paragraph [ref=e321]: Where Craft Meets Ceremony
+              - separator [ref=e322]
+              - paragraph [ref=e323]: Groom's Topor
+        - listitem [ref=e324]:
+          - link [ref=e325] [cursor=pointer]:
+            - /url: /collections/gachkouto
+            - img "Gachkouto" [ref=e326]
+            - generic [ref=e328]:
+              - paragraph [ref=e329]: Made for Moments That Matter
+              - separator [ref=e330]
+              - paragraph [ref=e331]: Gachkouto
+        - listitem [ref=e332]:
+          - link [ref=e333] [cursor=pointer]:
+            - /url: /collections/punya-kulo
+            - img "Punya Kulo" [ref=e334]
+            - generic [ref=e336]:
+              - paragraph [ref=e337]: Every Kulo Tells a Story
+              - separator [ref=e338]
+              - paragraph [ref=e339]: Punya Kulo
+        - listitem [ref=e340]:
+          - link [ref=e341] [cursor=pointer]:
+            - /url: /collections/borondala
+            - img "Borondala" [ref=e342]
+            - generic [ref=e344]:
+              - paragraph [ref=e345]: Bodhu Boron
+              - separator [ref=e346]
+              - paragraph [ref=e347]: Borondala
+        - listitem [ref=e348]:
+          - link [ref=e349] [cursor=pointer]:
+            - /url: /collections/panpata
+            - img "Panpata" [ref=e350]
+            - generic [ref=e352]:
+              - paragraph [ref=e353]: Honouring the Ritual of First Sight
+              - separator [ref=e354]
+              - paragraph [ref=e355]: Panpata
+        - listitem [ref=e356]:
+          - link [ref=e357] [cursor=pointer]:
+            - /url: /collections/dorpon
+            - img "Dorpon" [ref=e358]
+            - generic [ref=e360]:
+              - paragraph [ref=e361]: The Mirror of New Beginnings
+              - separator [ref=e362]
+              - paragraph [ref=e363]: Dorpon
+        - listitem [ref=e364]:
+          - link [ref=e365] [cursor=pointer]:
+            - /url: /collections/tottosuchi
+            - img "Tottosuchi" [ref=e366]
+            - generic [ref=e368]:
+              - paragraph [ref=e369]: The Tradition Behind Every Totto
+              - separator [ref=e370]
+              - paragraph [ref=e371]: Tottosuchi
+    - generic [ref=e373]:
+      - heading "Their art is the heartbeat of Bengal — don't let it fade away." [level=2] [ref=e374]
+      - link "Support Bengal's Artisans" [ref=e375] [cursor=pointer]:
+        - /url: /contact
+    - generic [ref=e376]:
+      - generic [ref=e377]:
+        - heading "Her Day, Her Mukut" [level=2] [ref=e378]
+        - paragraph [ref=e379]: More than an ornament — it's the emotion of becoming a bride.
+      - generic [ref=e380]:
+        - generic [ref=e382]:
+          - generic [ref=e383]:
+            - link "View Golden Touch Mukut Bengali Bride":
+              - /url: /products/golden-touch-mukut-bengali-bride
+              - img "Golden Touch Mukut Bengali Bride"
+              - generic [ref=e384] [cursor=pointer]: 6% OFF
+              - button "Add to wishlist" [ref=e386]
+            - link "Quick View" [ref=e390] [cursor=pointer]:
+              - /url: /products/golden-touch-mukut-bengali-bride
+          - generic [ref=e391]:
+            - paragraph [ref=e392]: mukut
+            - link [ref=e393] [cursor=pointer]:
+              - /url: /products/golden-touch-mukut-bengali-bride
+              - heading "Golden Touch Mukut Bengali Bride" [level=3] [ref=e394]
+            - generic [ref=e396]:
+              - generic [ref=e399]: "4.8"
+              - generic [ref=e400]: (18)
+            - generic [ref=e401]:
+              - generic [ref=e402]: ₹949
+              - generic [ref=e403]: ₹999
+            - button "Add Golden Touch Mukut Bengali Bride to cart" [ref=e405]: Add to Cart
+        - generic [ref=e407]:
+          - generic [ref=e408]:
+            - link "View Royal Classic Bridal Crown":
+              - /url: /products/royal-classic-bridal-crown
+              - img "Royal Classic Bridal Crown"
+              - generic [ref=e409] [cursor=pointer]:
+                - generic [ref=e410]: Best Seller
+                - generic [ref=e411]: 26% OFF
+              - button "Add to wishlist" [ref=e412]
+            - link "Quick View" [ref=e416] [cursor=pointer]:
+              - /url: /products/royal-classic-bridal-crown
+          - generic [ref=e417]:
+            - paragraph [ref=e418]: mukut
+            - link [ref=e419] [cursor=pointer]:
+              - /url: /products/royal-classic-bridal-crown
+              - heading "Royal Classic Bridal Crown" [level=3] [ref=e420]
+            - generic [ref=e422]:
+              - generic [ref=e425]: "4.9"
+              - generic [ref=e426]: (31)
+            - generic [ref=e427]:
+              - generic [ref=e428]: ₹749
+              - generic [ref=e429]: ₹999
+            - button "Add Royal Classic Bridal Crown to cart" [ref=e431]: Add to Cart
+        - generic [ref=e433]:
+          - generic [ref=e434]:
+            - link "View Royal Designer Bridal Mukut":
+              - /url: /products/royal-designer-bridal-mukut-1
+              - img "Royal Designer Bridal Mukut"
+              - generic [ref=e435] [cursor=pointer]:
+                - generic [ref=e436]: New
+                - generic [ref=e437]: 18% OFF
+              - button "Add to wishlist" [ref=e438]
+            - link "Quick View" [ref=e442] [cursor=pointer]:
+              - /url: /products/royal-designer-bridal-mukut-1
+          - generic [ref=e443]:
+            - paragraph [ref=e444]: mukut
+            - link [ref=e445] [cursor=pointer]:
+              - /url: /products/royal-designer-bridal-mukut-1
+              - heading "Royal Designer Bridal Mukut" [level=3] [ref=e446]
+            - generic [ref=e448]:
+              - generic [ref=e451]: "4.8"
+              - generic [ref=e452]: (15)
+            - generic [ref=e453]:
+              - generic [ref=e454]: ₹829
+              - generic [ref=e455]: ₹999
+            - button "Add Royal Designer Bridal Mukut to cart" [ref=e457]: Add to Cart
+        - generic [ref=e459]:
+          - generic [ref=e460]:
+            - link "View Shubhodrishti Bridal Mukut – Classic Bengali Elegance":
+              - /url: /products/shubhodrishti-bridal-mukut-classic-bengali-elegance
+              - img "Shubhodrishti Bridal Mukut – Classic Bengali Elegance"
+              - generic [ref=e461] [cursor=pointer]: 9% OFF
+              - button "Add to wishlist" [ref=e463]
+            - link "Quick View" [ref=e467] [cursor=pointer]:
+              - /url: /products/shubhodrishti-bridal-mukut-classic-bengali-elegance
+          - generic [ref=e468]:
+            - paragraph [ref=e469]: mukut
+            - link [ref=e470] [cursor=pointer]:
+              - /url: /products/shubhodrishti-bridal-mukut-classic-bengali-elegance
+              - heading "Shubhodrishti Bridal Mukut – Classic Bengali Elegance" [level=3] [ref=e471]
+            - generic [ref=e473]:
+              - generic [ref=e476]: "4.8"
+              - generic [ref=e477]: (19)
+            - generic [ref=e478]:
+              - generic [ref=e479]: ₹819
+              - generic [ref=e480]: ₹899
+            - button "Add Shubhodrishti Bridal Mukut – Classic Bengali Elegance to cart" [ref=e482]: Add to Cart
+        - generic [ref=e484]:
+          - generic [ref=e485]:
+            - link "View Elegant Bridal Wedding Mukut":
+              - /url: /products/elegant-bridal-wedding-mukut
+              - img "Elegant Bridal Wedding Mukut"
+              - generic [ref=e486] [cursor=pointer]:
+                - generic [ref=e487]: New
+                - generic [ref=e488]: 24% OFF
+              - button "Add to wishlist" [ref=e489]
+            - link "Quick View" [ref=e493] [cursor=pointer]:
+              - /url: /products/elegant-bridal-wedding-mukut
+          - generic [ref=e494]:
+            - paragraph [ref=e495]: mukut
+            - link [ref=e496] [cursor=pointer]:
+              - /url: /products/elegant-bridal-wedding-mukut
+              - heading "Elegant Bridal Wedding Mukut" [level=3] [ref=e497]
+            - generic [ref=e499]:
+              - generic [ref=e502]: "4.7"
+              - generic [ref=e503]: (14)
+            - generic [ref=e504]:
+              - generic [ref=e505]: ₹749
+              - generic [ref=e506]: ₹979
+            - button "Add Elegant Bridal Wedding Mukut to cart" [ref=e508]: Add to Cart
+        - generic [ref=e510]:
+          - generic [ref=e511]:
+            - link "View Golden Kundan Bridal Mukut":
+              - /url: /products/golden-kundan-bridal-mukut
+              - img "Golden Kundan Bridal Mukut"
+              - generic [ref=e512] [cursor=pointer]: 16% OFF
+              - button "Add to wishlist" [ref=e514]
+            - link "Quick View" [ref=e518] [cursor=pointer]:
+              - /url: /products/golden-kundan-bridal-mukut
+          - generic [ref=e519]:
+            - paragraph [ref=e520]: mukut
+            - link [ref=e521] [cursor=pointer]:
+              - /url: /products/golden-kundan-bridal-mukut
+              - heading "Golden Kundan Bridal Mukut" [level=3] [ref=e522]
+            - generic [ref=e524]:
+              - generic [ref=e527]: "4.7"
+              - generic [ref=e528]: (13)
+            - generic [ref=e529]:
+              - generic [ref=e530]: ₹849
+              - generic [ref=e531]: ₹999
+            - button "Add Golden Kundan Bridal Mukut to cart" [ref=e533]: Add to Cart
+        - generic [ref=e535]:
+          - generic [ref=e536]:
+            - link "View Bengali Red White Bridal Mukut":
+              - /url: /products/bengali-red-white-bridal-mukut
+              - img "Bengali Red White Bridal Mukut"
+              - generic [ref=e537] [cursor=pointer]: 19% OFF
+              - button "Add to wishlist" [ref=e539]
+            - link "Quick View" [ref=e543] [cursor=pointer]:
+              - /url: /products/bengali-red-white-bridal-mukut
+          - generic [ref=e544]:
+            - paragraph [ref=e545]: mukut
+            - link [ref=e546] [cursor=pointer]:
+              - /url: /products/bengali-red-white-bridal-mukut
+              - heading "Bengali Red White Bridal Mukut" [level=3] [ref=e547]
+            - generic [ref=e549]:
+              - generic [ref=e552]: "4.0"
+              - generic [ref=e553]: (10)
+            - generic [ref=e554]:
+              - generic [ref=e555]: ₹689
+              - generic [ref=e556]: ₹849
+            - button "Add Bengali Red White Bridal Mukut to cart" [ref=e558]: Add to Cart
+        - generic [ref=e560]:
+          - generic [ref=e561]:
+            - link "View SonaRashi – Golden Elegance Briddhi Mukut":
+              - /url: /products/sonarashi-golden-elegance-in-miniature
+              - img "SonaRashi – Golden Elegance Briddhi Mukut"
+              - generic [ref=e562] [cursor=pointer]:
+                - generic [ref=e563]: Best Seller
+                - generic [ref=e564]: 43% OFF
+              - button "Add to wishlist" [ref=e565]
+            - link "Quick View" [ref=e569] [cursor=pointer]:
+              - /url: /products/sonarashi-golden-elegance-in-miniature
+          - generic [ref=e570]:
+            - paragraph [ref=e571]: mukut
+            - link [ref=e572] [cursor=pointer]:
+              - /url: /products/sonarashi-golden-elegance-in-miniature
+              - heading "SonaRashi – Golden Elegance Briddhi Mukut" [level=3] [ref=e573]
+            - generic [ref=e575]:
+              - generic [ref=e578]: "4.6"
+              - generic [ref=e579]: (21)
+            - generic [ref=e580]:
+              - generic [ref=e581]: ₹399
+              - generic [ref=e582]: ₹699
+            - button "Add SonaRashi – Golden Elegance Briddhi Mukut to cart" [ref=e584]: Add to Cart
+        - generic [ref=e586]:
+          - generic [ref=e587]:
+            - link "View Subarna Shubho Bibaho Shola Mukut":
+              - /url: /products/subarna-shubho-bibaho-shola-mukut
+              - img "Subarna Shubho Bibaho Shola Mukut"
+              - generic [ref=e588] [cursor=pointer]: 31% OFF
+              - button "Add to wishlist" [ref=e590]
+            - link "Quick View" [ref=e594] [cursor=pointer]:
+              - /url: /products/subarna-shubho-bibaho-shola-mukut
+          - generic [ref=e595]:
+            - paragraph [ref=e596]: mukut
+            - link [ref=e597] [cursor=pointer]:
+              - /url: /products/subarna-shubho-bibaho-shola-mukut
+              - heading "Subarna Shubho Bibaho Shola Mukut" [level=3] [ref=e598]
+            - generic [ref=e600]:
+              - generic [ref=e603]: "4.9"
+              - generic [ref=e604]: (17)
+            - generic [ref=e605]:
+              - generic [ref=e606]: ₹929
+              - generic [ref=e607]: ₹1,329
+            - button "Add Subarna Shubho Bibaho Shola Mukut to cart" [ref=e609]: Add to Cart
+        - generic [ref=e611]:
+          - generic [ref=e612]:
+            - link "View Handcrafted Bengali Bridal Mukut Trio":
+              - /url: /products/handcrafted-bengali-bridal-mukut-trio
+              - img "Handcrafted Bengali Bridal Mukut Trio"
+              - generic [ref=e613] [cursor=pointer]:
+                - generic [ref=e614]: New
+                - generic [ref=e615]: 35% OFF
+              - button "Add to wishlist" [ref=e616]
+            - link "Quick View" [ref=e620] [cursor=pointer]:
+              - /url: /products/handcrafted-bengali-bridal-mukut-trio
+          - generic [ref=e621]:
+            - paragraph [ref=e622]: mukut
+            - link [ref=e623] [cursor=pointer]:
+              - /url: /products/handcrafted-bengali-bridal-mukut-trio
+              - heading "Handcrafted Bengali Bridal Mukut Trio" [level=3] [ref=e624]
+            - generic [ref=e626]:
+              - generic [ref=e629]: "4.8"
+              - generic [ref=e630]: (12)
+            - generic [ref=e631]:
+              - generic [ref=e632]: ₹1,049
+              - generic [ref=e633]: ₹1,599
+            - button "Add Handcrafted Bengali Bridal Mukut Trio to cart" [ref=e635]: Add to Cart
+      - link "View All" [ref=e637] [cursor=pointer]:
+        - /url: /collections/mukut
+    - generic [ref=e639]:
+      - generic [ref=e640]:
+        - heading "Steal the Deal" [level=2] [ref=e641]
+        - paragraph [ref=e642]: Don't miss out on our hottest offers! Exclusive discounts and limited-time deals on your favourite picks.
+      - generic [ref=e643]:
+        - generic [ref=e645]:
+          - generic [ref=e646]:
+            - link "View Royal Classic Bridal Crown":
+              - /url: /products/royal-classic-bridal-crown
+              - img "Royal Classic Bridal Crown"
+              - generic [ref=e647] [cursor=pointer]:
+                - generic [ref=e648]: Best Seller
+                - generic [ref=e649]: 26% OFF
+              - button "Add to wishlist" [ref=e650]
+            - link "Quick View" [ref=e654] [cursor=pointer]:
+              - /url: /products/royal-classic-bridal-crown
+          - generic [ref=e655]:
+            - paragraph [ref=e656]: mukut
+            - link [ref=e657] [cursor=pointer]:
+              - /url: /products/royal-classic-bridal-crown
+              - heading "Royal Classic Bridal Crown" [level=3] [ref=e658]
+            - generic [ref=e660]:
+              - generic [ref=e663]: "4.9"
+              - generic [ref=e664]: (31)
+            - generic [ref=e665]:
+              - generic [ref=e666]: ₹749
+              - generic [ref=e667]: ₹999
+            - button "Add Royal Classic Bridal Crown to cart" [ref=e669]: Add to Cart
+        - generic [ref=e671]:
+          - generic [ref=e672]:
+            - link "View SonaRashi – Golden Elegance Briddhi Mukut":
+              - /url: /products/sonarashi-golden-elegance-in-miniature
+              - img "SonaRashi – Golden Elegance Briddhi Mukut"
+              - generic [ref=e673] [cursor=pointer]:
+                - generic [ref=e674]: Best Seller
+                - generic [ref=e675]: 43% OFF
+              - button "Add to wishlist" [ref=e676]
+            - link "Quick View" [ref=e680] [cursor=pointer]:
+              - /url: /products/sonarashi-golden-elegance-in-miniature
+          - generic [ref=e681]:
+            - paragraph [ref=e682]: mukut
+            - link [ref=e683] [cursor=pointer]:
+              - /url: /products/sonarashi-golden-elegance-in-miniature
+              - heading "SonaRashi – Golden Elegance Briddhi Mukut" [level=3] [ref=e684]
+            - generic [ref=e686]:
+              - generic [ref=e689]: "4.6"
+              - generic [ref=e690]: (21)
+            - generic [ref=e691]:
+              - generic [ref=e692]: ₹399
+              - generic [ref=e693]: ₹699
+            - button "Add SonaRashi – Golden Elegance Briddhi Mukut to cart" [ref=e695]: Add to Cart
+        - generic [ref=e697]:
+          - generic [ref=e698]:
+            - link "View Regal Sholapith Topor for Groom (14 inch X 24 inch)":
+              - /url: /products/regal-sholapith-topor-for-groom
+              - img "Regal Sholapith Topor for Groom (14 inch X 24 inch)"
+              - generic [ref=e699] [cursor=pointer]:
+                - generic [ref=e700]: Best Seller
+                - generic [ref=e701]: 21% OFF
+              - button "Add to wishlist" [ref=e702]
+            - link "Quick View" [ref=e706] [cursor=pointer]:
+              - /url: /products/regal-sholapith-topor-for-groom
+          - generic [ref=e707]:
+            - paragraph [ref=e708]: topor
+            - link [ref=e709] [cursor=pointer]:
+              - /url: /products/regal-sholapith-topor-for-groom
+              - heading "Regal Sholapith Topor for Groom (14 inch X 24 inch)" [level=3] [ref=e710]
+            - generic [ref=e712]:
+              - generic [ref=e715]: "5.0"
+              - generic [ref=e716]: (24)
+            - generic [ref=e717]:
+              - generic [ref=e718]: ₹1,349
+              - generic [ref=e719]: ₹1,699
+            - button "Add Regal Sholapith Topor for Groom (14 inch X 24 inch) to cart" [ref=e721]: Add to Cart
+        - generic [ref=e723]:
+          - generic [ref=e724]:
+            - link "View Classic Handcrafted Bengali Topor (14 inch X 24 inch)":
+              - /url: /products/classic-handcrafted-bengali-topor
+              - img "Classic Handcrafted Bengali Topor (14 inch X 24 inch)"
+              - generic [ref=e725] [cursor=pointer]:
+                - generic [ref=e726]: Best Seller
+                - generic [ref=e727]: 20% OFF
+              - button "Add to wishlist" [ref=e728]
+            - link "Quick View" [ref=e732] [cursor=pointer]:
+              - /url: /products/classic-handcrafted-bengali-topor
+          - generic [ref=e733]:
+            - paragraph [ref=e734]: topor
+            - link [ref=e735] [cursor=pointer]:
+              - /url: /products/classic-handcrafted-bengali-topor
+              - heading "Classic Handcrafted Bengali Topor (14 inch X 24 inch)" [level=3] [ref=e736]
+            - generic [ref=e738]:
+              - generic [ref=e741]: "4.9"
+              - generic [ref=e742]: (27)
+            - generic [ref=e743]:
+              - generic [ref=e744]: ₹1,199
+              - generic [ref=e745]: ₹1,499
+            - button "Add Classic Handcrafted Bengali Topor (14 inch X 24 inch) to cart" [ref=e747]: Add to Cart
+        - generic [ref=e749]:
+          - generic [ref=e750]:
+            - link "View Shubho Bibaho Gachkouto – Wedding Essential":
+              - /url: /products/shubho-bibaho-gachkouto-wedding-essential
+              - img "Shubho Bibaho Gachkouto – Wedding Essential"
+              - generic [ref=e751] [cursor=pointer]:
+                - generic [ref=e752]: Best Seller
+                - generic [ref=e753]: 13% OFF
+              - button "Add to wishlist" [ref=e754]
+            - link "Quick View" [ref=e758] [cursor=pointer]:
+              - /url: /products/shubho-bibaho-gachkouto-wedding-essential
+          - generic [ref=e759]:
+            - paragraph [ref=e760]: gachkouto
+            - link [ref=e761] [cursor=pointer]:
+              - /url: /products/shubho-bibaho-gachkouto-wedding-essential
+              - heading "Shubho Bibaho Gachkouto – Wedding Essential" [level=3] [ref=e762]
+            - generic [ref=e764]:
+              - generic [ref=e767]: "4.9"
+              - generic [ref=e768]: (22)
+            - generic [ref=e769]:
+              - generic [ref=e770]: ₹879
+              - generic [ref=e771]: ₹999
+            - button "Add Shubho Bibaho Gachkouto – Wedding Essential to cart" [ref=e773]: Add to Cart
+        - generic [ref=e775]:
+          - generic [ref=e776]:
+            - link "View Handcrafted Green Leaf Kalka Gachkouto":
+              - /url: /products/handcrafted-green-leaf-kalka-gachkouto
+              - img "Handcrafted Green Leaf Kalka Gachkouto"
+              - generic [ref=e777] [cursor=pointer]:
+                - generic [ref=e778]: Best Seller
+                - generic [ref=e779]: 4% OFF
+              - button "Add to wishlist" [ref=e780]
+            - link "Quick View" [ref=e784] [cursor=pointer]:
+              - /url: /products/handcrafted-green-leaf-kalka-gachkouto
+          - generic [ref=e785]:
+            - paragraph [ref=e786]: gachkouto
+            - link [ref=e787] [cursor=pointer]:
+              - /url: /products/handcrafted-green-leaf-kalka-gachkouto
+              - heading "Handcrafted Green Leaf Kalka Gachkouto" [level=3] [ref=e788]
+            - generic [ref=e790]:
+              - generic [ref=e793]: "5.0"
+              - generic [ref=e794]: (9)
+            - generic [ref=e795]:
+              - generic [ref=e796]: ₹579
+              - generic [ref=e797]: ₹599
+            - button "Add Handcrafted Green Leaf Kalka Gachkouto to cart" [ref=e799]: Add to Cart
+        - generic [ref=e801]:
+          - generic [ref=e802]:
+            - link "View Traditional Punya Kulo with Red Border":
+              - /url: /products/traditional-punya-kulo-red-border
+              - img "Traditional Punya Kulo with Red Border"
+              - generic [ref=e803] [cursor=pointer]:
+                - generic [ref=e804]: Best Seller
+                - generic [ref=e805]: 21% OFF
+              - button "Add to wishlist" [ref=e806]
+            - link "Quick View" [ref=e810] [cursor=pointer]:
+              - /url: /products/traditional-punya-kulo-red-border
+          - generic [ref=e811]:
+            - paragraph [ref=e812]: punya-kulo
+            - link [ref=e813] [cursor=pointer]:
+              - /url: /products/traditional-punya-kulo-red-border
+              - heading "Traditional Punya Kulo with Red Border" [level=3] [ref=e814]
+            - generic [ref=e816]:
+              - generic [ref=e819]: "4.7"
+              - generic [ref=e820]: (14)
+            - generic [ref=e821]:
+              - generic [ref=e822]: ₹549
+              - generic [ref=e823]: ₹699
+            - button "Add Traditional Punya Kulo with Red Border to cart" [ref=e825]: Add to Cart
+        - generic [ref=e827]:
+          - generic [ref=e828]:
+            - link "View Traditional Borondala Set":
+              - /url: /products/traditional-borondala-set
+              - img "Traditional Borondala Set"
+              - generic [ref=e829] [cursor=pointer]:
+                - generic [ref=e830]: Best Seller
+                - generic [ref=e831]: 22% OFF
+              - button "Add to wishlist" [ref=e832]
+            - link "Quick View" [ref=e836] [cursor=pointer]:
+              - /url: /products/traditional-borondala-set
+          - generic [ref=e837]:
+            - paragraph [ref=e838]: borondala
+            - link [ref=e839] [cursor=pointer]:
+              - /url: /products/traditional-borondala-set
+              - heading "Traditional Borondala Set" [level=3] [ref=e840]
+            - generic [ref=e842]:
+              - generic [ref=e845]: "4.8"
+              - generic [ref=e846]: (13)
+            - generic [ref=e847]:
+              - generic [ref=e848]: ₹1,249
+              - generic [ref=e849]: ₹1,599
+            - button "Add Traditional Borondala Set to cart" [ref=e851]: Add to Cart
+    - generic [ref=e852]:
+      - generic [ref=e853]:
+        - heading "卍 For Your Forever! 卍" [level=2] [ref=e854]
+        - paragraph [ref=e855]: From one artisan's hand to another's heart — crafted to bless your special day.
+      - generic [ref=e856]:
+        - generic [ref=e858]:
+          - generic [ref=e859]:
+            - link "View Royal Classic Bridal Crown":
+              - /url: /products/royal-classic-bridal-crown
+              - img "Royal Classic Bridal Crown"
+              - generic [ref=e860] [cursor=pointer]:
+                - generic [ref=e861]: Best Seller
+                - generic [ref=e862]: 26% OFF
+              - button "Add to wishlist" [ref=e863]
+            - link "Quick View" [ref=e867] [cursor=pointer]:
+              - /url: /products/royal-classic-bridal-crown
+          - generic [ref=e868]:
+            - paragraph [ref=e869]: mukut
+            - link [ref=e870] [cursor=pointer]:
+              - /url: /products/royal-classic-bridal-crown
+              - heading "Royal Classic Bridal Crown" [level=3] [ref=e871]
+            - generic [ref=e873]:
+              - generic [ref=e876]: "4.9"
+              - generic [ref=e877]: (31)
+            - generic [ref=e878]:
+              - generic [ref=e879]: ₹749
+              - generic [ref=e880]: ₹999
+            - button "Add Royal Classic Bridal Crown to cart" [ref=e882]: Add to Cart
+        - generic [ref=e884]:
+          - generic [ref=e885]:
+            - link "View SonaRashi – Golden Elegance Briddhi Mukut":
+              - /url: /products/sonarashi-golden-elegance-in-miniature
+              - img "SonaRashi – Golden Elegance Briddhi Mukut"
+              - generic [ref=e886] [cursor=pointer]:
+                - generic [ref=e887]: Best Seller
+                - generic [ref=e888]: 43% OFF
+              - button "Add to wishlist" [ref=e889]
+            - link "Quick View" [ref=e893] [cursor=pointer]:
+              - /url: /products/sonarashi-golden-elegance-in-miniature
+          - generic [ref=e894]:
+            - paragraph [ref=e895]: mukut
+            - link [ref=e896] [cursor=pointer]:
+              - /url: /products/sonarashi-golden-elegance-in-miniature
+              - heading "SonaRashi – Golden Elegance Briddhi Mukut" [level=3] [ref=e897]
+            - generic [ref=e899]:
+              - generic [ref=e902]: "4.6"
+              - generic [ref=e903]: (21)
+            - generic [ref=e904]:
+              - generic [ref=e905]: ₹399
+              - generic [ref=e906]: ₹699
+            - button "Add SonaRashi – Golden Elegance Briddhi Mukut to cart" [ref=e908]: Add to Cart
+        - generic [ref=e910]:
+          - generic [ref=e911]:
+            - link "View Regal Sholapith Topor for Groom (14 inch X 24 inch)":
+              - /url: /products/regal-sholapith-topor-for-groom
+              - img "Regal Sholapith Topor for Groom (14 inch X 24 inch)"
+              - generic [ref=e912] [cursor=pointer]:
+                - generic [ref=e913]: Best Seller
+                - generic [ref=e914]: 21% OFF
+              - button "Add to wishlist" [ref=e915]
+            - link "Quick View" [ref=e919] [cursor=pointer]:
+              - /url: /products/regal-sholapith-topor-for-groom
+          - generic [ref=e920]:
+            - paragraph [ref=e921]: topor
+            - link [ref=e922] [cursor=pointer]:
+              - /url: /products/regal-sholapith-topor-for-groom
+              - heading "Regal Sholapith Topor for Groom (14 inch X 24 inch)" [level=3] [ref=e923]
+            - generic [ref=e925]:
+              - generic [ref=e928]: "5.0"
+              - generic [ref=e929]: (24)
+            - generic [ref=e930]:
+              - generic [ref=e931]: ₹1,349
+              - generic [ref=e932]: ₹1,699
+            - button "Add Regal Sholapith Topor for Groom (14 inch X 24 inch) to cart" [ref=e934]: Add to Cart
+        - generic [ref=e936]:
+          - generic [ref=e937]:
+            - link "View Classic Handcrafted Bengali Topor (14 inch X 24 inch)":
+              - /url: /products/classic-handcrafted-bengali-topor
+              - img "Classic Handcrafted Bengali Topor (14 inch X 24 inch)"
+              - generic [ref=e938] [cursor=pointer]:
+                - generic [ref=e939]: Best Seller
+                - generic [ref=e940]: 20% OFF
+              - button "Add to wishlist" [ref=e941]
+            - link "Quick View" [ref=e945] [cursor=pointer]:
+              - /url: /products/classic-handcrafted-bengali-topor
+          - generic [ref=e946]:
+            - paragraph [ref=e947]: topor
+            - link [ref=e948] [cursor=pointer]:
+              - /url: /products/classic-handcrafted-bengali-topor
+              - heading "Classic Handcrafted Bengali Topor (14 inch X 24 inch)" [level=3] [ref=e949]
+            - generic [ref=e951]:
+              - generic [ref=e954]: "4.9"
+              - generic [ref=e955]: (27)
+            - generic [ref=e956]:
+              - generic [ref=e957]: ₹1,199
+              - generic [ref=e958]: ₹1,499
+            - button "Add Classic Handcrafted Bengali Topor (14 inch X 24 inch) to cart" [ref=e960]: Add to Cart
+        - generic [ref=e962]:
+          - generic [ref=e963]:
+            - link "View Shubho Bibaho Gachkouto – Wedding Essential":
+              - /url: /products/shubho-bibaho-gachkouto-wedding-essential
+              - img "Shubho Bibaho Gachkouto – Wedding Essential"
+              - generic [ref=e964] [cursor=pointer]:
+                - generic [ref=e965]: Best Seller
+                - generic [ref=e966]: 13% OFF
+              - button "Add to wishlist" [ref=e967]
+            - link "Quick View" [ref=e971] [cursor=pointer]:
+              - /url: /products/shubho-bibaho-gachkouto-wedding-essential
+          - generic [ref=e972]:
+            - paragraph [ref=e973]: gachkouto
+            - link [ref=e974] [cursor=pointer]:
+              - /url: /products/shubho-bibaho-gachkouto-wedding-essential
+              - heading "Shubho Bibaho Gachkouto – Wedding Essential" [level=3] [ref=e975]
+            - generic [ref=e977]:
+              - generic [ref=e980]: "4.9"
+              - generic [ref=e981]: (22)
+            - generic [ref=e982]:
+              - generic [ref=e983]: ₹879
+              - generic [ref=e984]: ₹999
+            - button "Add Shubho Bibaho Gachkouto – Wedding Essential to cart" [ref=e986]: Add to Cart
+        - generic [ref=e988]:
+          - generic [ref=e989]:
+            - link "View Handcrafted Green Leaf Kalka Gachkouto":
+              - /url: /products/handcrafted-green-leaf-kalka-gachkouto
+              - img "Handcrafted Green Leaf Kalka Gachkouto"
+              - generic [ref=e990] [cursor=pointer]:
+                - generic [ref=e991]: Best Seller
+                - generic [ref=e992]: 4% OFF
+              - button "Add to wishlist" [ref=e993]
+            - link "Quick View" [ref=e997] [cursor=pointer]:
+              - /url: /products/handcrafted-green-leaf-kalka-gachkouto
+          - generic [ref=e998]:
+            - paragraph [ref=e999]: gachkouto
+            - link [ref=e1000] [cursor=pointer]:
+              - /url: /products/handcrafted-green-leaf-kalka-gachkouto
+              - heading "Handcrafted Green Leaf Kalka Gachkouto" [level=3] [ref=e1001]
+            - generic [ref=e1003]:
+              - generic [ref=e1006]: "5.0"
+              - generic [ref=e1007]: (9)
+            - generic [ref=e1008]:
+              - generic [ref=e1009]: ₹579
+              - generic [ref=e1010]: ₹599
+            - button "Add Handcrafted Green Leaf Kalka Gachkouto to cart" [ref=e1012]: Add to Cart
+        - generic [ref=e1014]:
+          - generic [ref=e1015]:
+            - link "View Traditional Punya Kulo with Red Border":
+              - /url: /products/traditional-punya-kulo-red-border
+              - img "Traditional Punya Kulo with Red Border"
+              - generic [ref=e1016] [cursor=pointer]:
+                - generic [ref=e1017]: Best Seller
+                - generic [ref=e1018]: 21% OFF
+              - button "Add to wishlist" [ref=e1019]
+            - link "Quick View" [ref=e1023] [cursor=pointer]:
+              - /url: /products/traditional-punya-kulo-red-border
+          - generic [ref=e1024]:
+            - paragraph [ref=e1025]: punya-kulo
+            - link [ref=e1026] [cursor=pointer]:
+              - /url: /products/traditional-punya-kulo-red-border
+              - heading "Traditional Punya Kulo with Red Border" [level=3] [ref=e1027]
+            - generic [ref=e1029]:
+              - generic [ref=e1032]: "4.7"
+              - generic [ref=e1033]: (14)
+            - generic [ref=e1034]:
+              - generic [ref=e1035]: ₹549
+              - generic [ref=e1036]: ₹699
+            - button "Add Traditional Punya Kulo with Red Border to cart" [ref=e1038]: Add to Cart
+        - generic [ref=e1040]:
+          - generic [ref=e1041]:
+            - link "View Traditional Borondala Set":
+              - /url: /products/traditional-borondala-set
+              - img "Traditional Borondala Set"
+              - generic [ref=e1042] [cursor=pointer]:
+                - generic [ref=e1043]: Best Seller
+                - generic [ref=e1044]: 22% OFF
+              - button "Add to wishlist" [ref=e1045]
+            - link "Quick View" [ref=e1049] [cursor=pointer]:
+              - /url: /products/traditional-borondala-set
+          - generic [ref=e1050]:
+            - paragraph [ref=e1051]: borondala
+            - link [ref=e1052] [cursor=pointer]:
+              - /url: /products/traditional-borondala-set
+              - heading "Traditional Borondala Set" [level=3] [ref=e1053]
+            - generic [ref=e1055]:
+              - generic [ref=e1058]: "4.8"
+              - generic [ref=e1059]: (13)
+            - generic [ref=e1060]:
+              - generic [ref=e1061]: ₹1,249
+              - generic [ref=e1062]: ₹1,599
+            - button "Add Traditional Borondala Set to cart" [ref=e1064]: Add to Cart
+        - generic [ref=e1066]:
+          - generic [ref=e1067]:
+            - link "View Complete Tottosuchi Set":
+              - /url: /products/complete-tottosuchi-set
+              - img "Complete Tottosuchi Set"
+              - generic [ref=e1068] [cursor=pointer]:
+                - generic [ref=e1069]: Best Seller
+                - generic [ref=e1070]: 24% OFF
+              - button "Add to wishlist" [ref=e1071]
+            - link "Quick View" [ref=e1075] [cursor=pointer]:
+              - /url: /products/complete-tottosuchi-set
+          - generic [ref=e1076]:
+            - paragraph [ref=e1077]: tottosuchi
+            - link [ref=e1078] [cursor=pointer]:
+              - /url: /products/complete-tottosuchi-set
+              - heading "Complete Tottosuchi Set" [level=3] [ref=e1079]
+            - generic [ref=e1081]:
+              - generic [ref=e1084]: "4.8"
+              - generic [ref=e1085]: (9)
+            - generic [ref=e1086]:
+              - generic [ref=e1087]: ₹1,899
+              - generic [ref=e1088]: ₹2,499
+            - button "Add Complete Tottosuchi Set to cart" [ref=e1090]: Add to Cart
+      - generic [ref=e1091]:
+        - heading "Need Help Choosing? Talk to Us" [level=2] [ref=e1092]
+        - paragraph [ref=e1093]: Call or WhatsApp us at +91 9339414144 — we'll help you pick the perfect pieces for your big day.
+        - generic [ref=e1094]:
+          - link "WhatsApp Us" [ref=e1095] [cursor=pointer]:
+            - /url: https://wa.me/919339414144
+          - link "Call Now" [ref=e1096] [cursor=pointer]:
+            - /url: tel:+919339414144
+  - contentinfo [ref=e1097]:
+    - generic [ref=e1098]:
+      - generic [ref=e1099]:
+        - generic [ref=e1100]:
+          - link "Sampradan Home" [ref=e1101] [cursor=pointer]:
+            - /url: /
+            - text: Sampradan
+          - paragraph [ref=e1102]: Handcrafted Bengali wedding essentials — Mukut, Topor, Gachkouto, and more. Preserving traditions, one masterpiece at a time.
+          - generic [ref=e1103]:
+            - generic [ref=e1104]: Barui Para, Ambika Kalna, Burdwan, 713409
+            - link "sampradan.kalna@gmail.com" [ref=e1112] [cursor=pointer]:
+              - /url: mailto:sampradan.kalna@gmail.com
+            - link "+91 9339414144" [ref=e1116] [cursor=pointer]:
+              - /url: tel:9339414144
+          - generic [ref=e1117]:
+            - link "Facebook" [ref=e1118] [cursor=pointer]:
+              - /url: https://www.facebook.com/p/সাম্প্রদানSampradan-61591231862613/
+            - link "Instagram" [ref=e1121] [cursor=pointer]:
+              - /url: https://www.instagram.com/sampra.dan
+            - link "WhatsApp" [ref=e1124] [cursor=pointer]:
+              - /url: https://wa.me/919339414144
+        - generic [ref=e1127]:
+          - heading "Shop" [level=3] [ref=e1128]
+          - navigation "Shop links" [ref=e1129]:
+            - list [ref=e1130]:
+              - listitem [ref=e1131]:
+                - link "All Products" [ref=e1132] [cursor=pointer]:
+                  - /url: /collections/all
+              - listitem [ref=e1133]:
+                - link "Bride's Mukut" [ref=e1134] [cursor=pointer]:
+                  - /url: /collections/mukut
+              - listitem [ref=e1135]:
+                - link "Groom's Topor" [ref=e1136] [cursor=pointer]:
+                  - /url: /collections/topor
+              - listitem [ref=e1137]:
+                - link "Gachkouto" [ref=e1138] [cursor=pointer]:
+                  - /url: /collections/gachkouto
+              - listitem [ref=e1139]:
+                - link "Punya Kulo" [ref=e1140] [cursor=pointer]:
+                  - /url: /collections/punya-kulo
+              - listitem [ref=e1141]:
+                - link "Wedding Essentials" [ref=e1142] [cursor=pointer]:
+                  - /url: /collections/vivaah-essentials
+        - generic [ref=e1143]:
+          - heading "Support" [level=3] [ref=e1144]
+          - navigation "Support links" [ref=e1145]:
+            - list [ref=e1146]:
+              - listitem [ref=e1147]:
+                - link "Contact Us" [ref=e1148] [cursor=pointer]:
+                  - /url: /contact
+              - listitem [ref=e1149]:
+                - link "FAQs" [ref=e1150] [cursor=pointer]:
+                  - /url: /faq
+              - listitem [ref=e1151]:
+                - link "Shipping Policy" [ref=e1152] [cursor=pointer]:
+                  - /url: /shipping
+              - listitem [ref=e1153]:
+                - link "Return Policy" [ref=e1154] [cursor=pointer]:
+                  - /url: /returns
+              - listitem [ref=e1155]:
+                - link "Track Order" [ref=e1156] [cursor=pointer]:
+                  - /url: /track-order
+        - generic [ref=e1157]:
+          - heading "Company" [level=3] [ref=e1158]
+          - navigation "Company links" [ref=e1159]:
+            - list [ref=e1160]:
+              - listitem [ref=e1161]:
+                - link "About Us" [ref=e1162] [cursor=pointer]:
+                  - /url: /about
+              - listitem [ref=e1163]:
+                - link "Our Artisans" [ref=e1164] [cursor=pointer]:
+                  - /url: /artisans
+              - listitem [ref=e1165]:
+                - link "Blog" [ref=e1166] [cursor=pointer]:
+                  - /url: /blog
+              - listitem [ref=e1167]:
+                - link "Careers" [ref=e1168] [cursor=pointer]:
+                  - /url: /careers
+              - listitem [ref=e1169]:
+                - link "Press" [ref=e1170] [cursor=pointer]:
+                  - /url: /press
+      - generic [ref=e1171]:
+        - paragraph [ref=e1172]: © 2026 Sampradan. All rights reserved. Crafted with tradition in Kalna, West Bengal.
+        - navigation "Legal links" [ref=e1173]:
+          - link "Privacy Policy" [ref=e1174] [cursor=pointer]:
+            - /url: /privacy
+          - link "Terms of Service" [ref=e1175] [cursor=pointer]:
+            - /url: /terms
+          - link "Refund Policy" [ref=e1176] [cursor=pointer]:
+            - /url: /refund-policy
+          - link "Cookie Policy" [ref=e1177] [cursor=pointer]:
+            - /url: /cookies
+  - dialog "Shopping cart" [ref=e1178]:
+    - generic [ref=e1179]:
+      - heading "Your Cart" [level=2] [ref=e1180]
+      - button "Close cart" [ref=e1181]
+    - generic [ref=e1184]:
+      - paragraph [ref=e1187]: Your cart is empty.
+      - link "Start Shopping" [ref=e1188] [cursor=pointer]:
+        - /url: /collections/all
+  - button "Open Next.js Dev Tools" [ref=e1194] [cursor=pointer]

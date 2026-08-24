@@ -11,14 +11,14 @@ const slides = [
     subtitle: "Handcrafted crowns for the Bengali bride — tradition in every detail.",
     cta: "Shop Mukut",
     href: "/collections/mukut",
-    image: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1600&h=700&fit=crop&auto=format&q=80",
+    image: "/images/hero/bride.jpg",
   },
   {
     title: "Vivaah Essentials",
     subtitle: "Topor, Gachkouto, Punya Kulo & more — everything for your wedding.",
     cta: "Explore Collection",
     href: "/collections/vivaah-essentials",
-    image: "https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=1600&h=700&fit=crop&auto=format&q=80",
+    image: "/images/hero/wedding.jpg",
   },
 ];
 
@@ -42,11 +42,11 @@ export function HeroSlider() {
           aria-hidden={i !== current}
         >
           <Image src={slide.image} alt="" fill priority={i === 0} className="object-cover" sizes="100vw" />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#1A1A2E]/80 via-[#1A1A2E]/40 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#2A1518]/85 via-[#2A1518]/45 to-transparent" />
           <div className="relative h-full max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col justify-center">
-            <p className="text-[#D4A574] font-medium tracking-widest uppercase text-sm mb-3">॥ সম্প্রদান ॥</p>
-            <h1 className="text-4xl md:text-6xl font-bold text-white max-w-xl leading-tight">{slide.title}</h1>
-            <p className="text-white/90 mt-4 max-w-md text-lg">{slide.subtitle}</p>
+            <p className="font-bengali text-[#E3C766] text-xl mb-2">॥ সম্প্রদান ॥</p>
+            <h1 className="text-4xl md:text-6xl text-white max-w-xl leading-tight">{slide.title}</h1>
+            <p className="text-white/90 mt-4 max-w-md text-lg leading-relaxed">{slide.subtitle}</p>
             <div className="mt-8">
               <Link href={slide.href} className="btn-primary">{slide.cta}</Link>
             </div>
@@ -61,7 +61,7 @@ export function HeroSlider() {
             aria-label={`Go to slide ${i + 1}`}
             className={classNames(
               "w-3 h-3 rounded-full transition-all",
-              i === current ? "bg-[#D4A574] w-8" : "bg-white/50 hover:bg-white"
+              i === current ? "bg-[#C9A227] w-8" : "bg-white/50 hover:bg-white"
             )}
           />
         ))}

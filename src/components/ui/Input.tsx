@@ -16,7 +16,7 @@ export const Input = forwardRef<HTMLInputElement, InputProps>(
     return (
       <div className="w-full">
         {label && (
-          <label htmlFor={inputId} className="block text-sm font-medium text-[#1A1A2E] mb-1.5">
+          <label htmlFor={inputId} className="block text-sm font-medium text-[#2A1518] mb-1.5">
             {label}
           </label>
         )}
@@ -24,8 +24,8 @@ export const Input = forwardRef<HTMLInputElement, InputProps>(
           ref={ref}
           id={inputId}
           className={classNames(
-            "w-full px-4 py-2.5 border rounded-lg bg-white text-[#1A1A2E] placeholder:text-gray-400",
-            "focus:outline-none focus:ring-2 focus:ring-[#D4A574] focus:border-transparent",
+            "w-full px-4 py-2.5 border rounded-lg bg-white text-[#2A1518] placeholder:text-gray-400",
+            "focus:outline-none focus:ring-2 focus:ring-[#C9A227] focus:border-transparent",
             "transition-all duration-200",
             error ? "border-red-500 focus:ring-red-500" : "border-gray-300 hover:border-gray-400",
             "disabled:bg-gray-100 disabled:cursor-not-allowed",
@@ -59,7 +59,7 @@ export const Textarea = forwardRef<HTMLTextAreaElement, TextareaHTMLAttributes<H
     return (
       <div className="w-full">
         {label && (
-          <label htmlFor={inputId} className="block text-sm font-medium text-[#1A1A2E] mb-1.5">
+          <label htmlFor={inputId} className="block text-sm font-medium text-[#2A1518] mb-1.5">
             {label}
           </label>
         )}
@@ -67,8 +67,8 @@ export const Textarea = forwardRef<HTMLTextAreaElement, TextareaHTMLAttributes<H
           ref={ref}
           id={inputId}
           className={classNames(
-            "w-full px-4 py-2.5 border rounded-lg bg-white text-[#1A1A2E] placeholder:text-gray-400 resize-y min-h-[100px]",
-            "focus:outline-none focus:ring-2 focus:ring-[#D4A574] focus:border-transparent",
+            "w-full px-4 py-2.5 border rounded-lg bg-white text-[#2A1518] placeholder:text-gray-400 resize-y min-h-[100px]",
+            "focus:outline-none focus:ring-2 focus:ring-[#C9A227] focus:border-transparent",
             "transition-all duration-200",
             error ? "border-red-500 focus:ring-red-500" : "border-gray-300 hover:border-gray-400",
             "disabled:bg-gray-100 disabled:cursor-not-allowed",
@@ -94,7 +94,7 @@ export const Select = forwardRef<HTMLSelectElement, SelectHTMLAttributes<HTMLSel
     return (
       <div className="w-full">
         {label && (
-          <label htmlFor={selectId} className="block text-sm font-medium text-[#1A1A2E] mb-1.5">
+          <label htmlFor={selectId} className="block text-sm font-medium text-[#2A1518] mb-1.5">
             {label}
           </label>
         )}
@@ -102,8 +102,8 @@ export const Select = forwardRef<HTMLSelectElement, SelectHTMLAttributes<HTMLSel
           ref={ref}
           id={selectId}
           className={classNames(
-            "w-full px-4 py-2.5 border rounded-lg bg-white text-[#1A1A2E]",
-            "focus:outline-none focus:ring-2 focus:ring-[#D4A574] focus:border-transparent",
+            "w-full px-4 py-2.5 border rounded-lg bg-white text-[#2A1518]",
+            "focus:outline-none focus:ring-2 focus:ring-[#C9A227] focus:border-transparent",
             "transition-all duration-200 appearance-none",
             "bg-[url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20fill%3D%22%23666%22%20d%3D%22M4.646%207.646a.5.5%200%201%20.708-.708L8%2010.293l2.646-2.647a.5.5%200%201%20.708.708l-3%203a.5.5%200%201-.708%200l-3-3z%22%2F%3E%3C%2Fsvg%3E')] bg-no-repeat bg-right-3 bg-center pr-10",
             error ? "border-red-500 focus:ring-red-500" : "border-gray-300 hover:border-gray-400",

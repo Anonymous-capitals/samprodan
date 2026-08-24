@@ -13,7 +13,7 @@ export default function WishlistPage() {
 
   return (
     <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-12">
-      <h1 className="text-3xl font-bold text-[#1A1A2E]">My Wishlist</h1>
+      <h1 className="text-3xl font-bold text-[#2A1518]">My Wishlist</h1>
 
       {wishlist.length === 0 ? (
         <div className="text-center py-24">
@@ -31,7 +31,7 @@ export default function WishlistPage() {
                 <Image src={item.product.images[0]} alt={item.product.name} fill className="object-cover" sizes="112px" />
               </Link>
               <div className="flex-1 min-w-0 flex flex-col">
-                <Link href={`/products/${item.product.id}`} className="font-medium text-[#1A1A2E] line-clamp-2 hover:text-[#D4A574]">{item.product.name}</Link>
+                <Link href={`/products/${item.product.id}`} className="font-medium text-[#2A1518] line-clamp-2 hover:text-[#8C6A1F]">{item.product.name}</Link>
                 <span className="font-bold mt-1">{formatPrice(item.product.price)}</span>
                 <div className="mt-auto flex gap-2 pt-2">
                   <Button size="sm" onClick={() => addToCart(item.product)}>Add to Cart</Button>

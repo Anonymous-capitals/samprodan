@@ -14,10 +14,10 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(
     const baseStyles = "inline-flex items-center justify-center font-medium transition-all duration-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed";
 
     const variants = {
-      primary: "bg-[#D4A574] text-white hover:bg-[#C49564] focus:ring-[#D4A574]",
-      secondary: "bg-[#1A1A2E] text-white hover:bg-[#2A2A3E] focus:ring-[#1A1A2E]",
-      outline: "border-2 border-[#D4A574] text-[#D4A574] hover:bg-[#D4A574] hover:text-white focus:ring-[#D4A574]",
-      ghost: "text-[#1A1A2E] hover:bg-[#F5F0E8] focus:ring-[#D4A574]",
+      primary: "bg-[#8E1F2F] text-white hover:bg-[#6E1622] focus:ring-[#8E1F2F]",
+      secondary: "bg-[#2A1518] text-white hover:bg-[#3D2024] focus:ring-[#2A1518]",
+      outline: "border-2 border-[#8E1F2F] text-[#8E1F2F] hover:bg-[#8E1F2F] hover:text-white focus:ring-[#8E1F2F]",
+      ghost: "text-[#2A1518] hover:bg-[#F7EDE8] focus:ring-[#8E1F2F]",
       whatsapp: "bg-[#25D366] text-white hover:bg-[#1DB954] focus:ring-[#25D366]",
     };
 

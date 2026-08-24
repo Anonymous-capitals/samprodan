@@ -32,8 +32,8 @@ export function CartDrawer() {
         aria-label="Shopping cart"
       >
         <div className="flex items-center justify-between p-5 border-b border-gray-100">
-          <h2 className="text-lg font-semibold text-[#1A1A2E]">Your Cart</h2>
-          <button onClick={() => setIsOpen(false)} aria-label="Close cart" className="p-2 text-gray-500 hover:text-[#1A1A2E]">
+          <h2 className="text-lg font-semibold text-[#2A1518]">Your Cart</h2>
+          <button onClick={() => setIsOpen(false)} aria-label="Close cart" className="p-2 text-gray-500 hover:text-[#2A1518]">
             <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
             </svg>
@@ -59,17 +59,17 @@ export function CartDrawer() {
                       <Image src={item.product.images[0]} alt={item.product.name} fill className="object-cover" sizes="80px" />
                     </div>
                     <div className="flex-1 min-w-0">
-                      <Link href={`/products/${item.product.id}`} onClick={() => setIsOpen(false)} className="font-medium text-sm text-[#1A1A2E] line-clamp-2 hover:text-[#D4A574]">
+                      <Link href={`/products/${item.product.id}`} onClick={() => setIsOpen(false)} className="font-medium text-sm text-[#2A1518] line-clamp-2 hover:text-[#8C6A1F]">
                         {item.product.name}
                       </Link>
                       {item.variant && <p className="text-xs text-gray-500 mt-0.5">{item.variant.name}</p>}
                       <div className="flex items-center justify-between mt-2">
                         <div className="flex items-center border border-gray-200 rounded-lg">
-                          <button onClick={() => updateQuantity(item.product.id, item.quantity - 1, item.variant?.id)} className="px-2.5 py-1 text-gray-600 hover:text-[#D4A574]" aria-label="Decrease quantity">−</button>
+                          <button onClick={() => updateQuantity(item.product.id, item.quantity - 1, item.variant?.id)} className="px-2.5 py-1 text-gray-600 hover:text-[#8C6A1F]" aria-label="Decrease quantity">−</button>
                           <span className="px-2 text-sm font-medium" aria-live="polite">{item.quantity}</span>
-                          <button onClick={() => updateQuantity(item.product.id, item.quantity + 1, item.variant?.id)} className="px-2.5 py-1 text-gray-600 hover:text-[#D4A574]" aria-label="Increase quantity">+</button>
+                          <button onClick={() => updateQuantity(item.product.id, item.quantity + 1, item.variant?.id)} className="px-2.5 py-1 text-gray-600 hover:text-[#8C6A1F]" aria-label="Increase quantity">+</button>
                         </div>
-                        <span className="text-sm font-bold text-[#1A1A2E]">{formatPrice(price * item.quantity)}</span>
+                        <span className="text-sm font-bold text-[#2A1518]">{formatPrice(price * item.quantity)}</span>
                       </div>
                     </div>
                     <button onClick={() => removeFromCart(item.product.id, item.variant?.id)} aria-label={`Remove ${item.product.name}`} className="p-1 self-start text-gray-400 hover:text-red-500">
@@ -85,7 +85,7 @@ export function CartDrawer() {
             <div className="border-t border-gray-100 p-5 space-y-4">
               <div className="flex items-center justify-between">
                 <span className="text-gray-600">Subtotal</span>
-                <span className="text-xl font-bold text-[#1A1A2E]">{formatPrice(cartTotal)}</span>
+                <span className="text-xl font-bold text-[#2A1518]">{formatPrice(cartTotal)}</span>
               </div>
               <p className="text-xs text-gray-500">Free delivery on all orders. Coupon FLAT05 for 5% off.</p>
               <a href={whatsappOrderUrl()} target="_blank" rel="noopener noreferrer" className="btn-whatsapp w-full">

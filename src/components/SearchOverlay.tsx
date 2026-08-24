@@ -36,7 +36,7 @@ export function SearchOverlay({ open, onClose }: { open: boolean; onClose: () =>
 
   return (
     <div
-      className="fixed inset-0 z-[80] bg-[#1A1A2E]/40 backdrop-blur-xl animate-fade-in"
+      className="fixed inset-0 z-[80] bg-[#2A1518]/40 backdrop-blur-xl animate-fade-in"
       onClick={onClose}
       role="dialog"
       aria-modal="true"
@@ -53,10 +53,10 @@ export function SearchOverlay({ open, onClose }: { open: boolean; onClose: () =>
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Search mukut, topor, gachkouto..."
-            className="w-full pl-14 pr-14 py-4 rounded-2xl bg-white shadow-2xl text-lg text-[#1A1A2E] placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-[#D4A574]"
+            className="w-full pl-14 pr-14 py-4 rounded-2xl bg-white shadow-2xl text-lg text-[#2A1518] placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-[#C9A227]"
             aria-label="Search products"
           />
-          <button onClick={onClose} aria-label="Close search" className="absolute right-4 top-1/2 -translate-y-1/2 p-2 text-gray-400 hover:text-[#1A1A2E]">
+          <button onClick={onClose} aria-label="Close search" className="absolute right-4 top-1/2 -translate-y-1/2 p-2 text-gray-400 hover:text-[#2A1518]">
             <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
             </svg>
@@ -71,15 +71,15 @@ export function SearchOverlay({ open, onClose }: { open: boolean; onClose: () =>
               <ul className="divide-y divide-gray-100">
                 {results.map((p) => (
                   <li key={p.id}>
-                    <Link href={`/products/${p.id}`} onClick={onClose} className="flex items-center gap-4 p-4 hover:bg-[#F5F0E8] transition-colors">
+                    <Link href={`/products/${p.id}`} onClick={onClose} className="flex items-center gap-4 p-4 hover:bg-[#F7EDE8] transition-colors">
                       <div className="relative w-14 h-14 rounded-lg overflow-hidden bg-gray-50 flex-shrink-0">
                         <Image src={p.images[0]} alt="" fill className="object-cover" sizes="56px" />
                       </div>
                       <div className="flex-1 min-w-0">
-                        <p className="font-medium text-[#1A1A2E] truncate">{p.name}</p>
+                        <p className="font-medium text-[#2A1518] truncate">{p.name}</p>
                         <p className="text-sm text-gray-500 capitalize">{p.category}</p>
                       </div>
-                      <span className="font-bold text-[#1A1A2E]">{formatPrice(p.price)}</span>
+                      <span className="font-bold text-[#2A1518]">{formatPrice(p.price)}</span>
                     </Link>
                   </li>
                 ))}
@@ -91,7 +91,7 @@ export function SearchOverlay({ open, onClose }: { open: boolean; onClose: () =>
         {query.trim() === "" && (
           <div className="mt-6 flex flex-wrap justify-center gap-2">
             {["Mukut", "Topor", "Gachkouto", "Panpata", "Kulo"].map((term) => (
-              <button key={term} onClick={() => setQuery(term)} className="px-4 py-2 rounded-full bg-white/80 text-sm font-medium text-[#1A1A2E] hover:bg-white transition-colors">
+              <button key={term} onClick={() => setQuery(term)} className="px-4 py-2 rounded-full bg-white/80 text-sm font-medium text-[#2A1518] hover:bg-white transition-colors">
                 {term}
               </button>
             ))}

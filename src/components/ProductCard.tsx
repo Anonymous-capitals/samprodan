@@ -36,7 +36,7 @@ export function ProductCard({ product, variant = "default", priority = false }: 
 
   if (variant === "compact") {
     return (
-      <Link href={`/products/${product.id}`} className="flex gap-3 bg-white rounded-lg border border-gray-100 hover:border-[#D4A574]/30 transition-all p-2 group">
+      <Link href={`/products/${product.id}`} className="flex gap-3 bg-white rounded-lg border border-gray-100 hover:border-[#8E1F2F]/30 transition-all p-2 group">
         <div className="relative w-20 h-20 flex-shrink-0 rounded-lg overflow-hidden bg-gray-50">
           {product.images[0] && !imageError && (
             <Image
@@ -57,10 +57,10 @@ export function ProductCard({ product, variant = "default", priority = false }: 
         </div>
         <div className="flex-1 min-w-0 flex flex-col justify-between">
           <div>
-            <p className="text-xs font-medium text-[#D4A574] uppercase tracking-wider">{product.category}</p>
-            <h3 className="text-sm font-medium text-[#1A1A2E] line-clamp-1 group-hover:text-[#D4A574] transition-colors">{product.name}</h3>
+            <p className="text-xs font-medium text-[#8C6A1F] uppercase tracking-wider">{product.category}</p>
+            <h3 className="text-sm font-medium text-[#2A1518] line-clamp-1 group-hover:text-[#8E1F2F] transition-colors">{product.name}</h3>
             <div className="flex items-center gap-2 mt-1">
-              <span className="text-sm font-semibold text-[#1A1A2E]">{formatPrice(product.price)}</span>
+              <span className="text-sm font-semibold text-[#2A1518]">{formatPrice(product.price)}</span>
               {product.originalPrice > product.price && (
                 <span className="text-xs text-gray-400 line-through">{formatPrice(product.originalPrice)}</span>
               )}
@@ -76,8 +76,8 @@ export function ProductCard({ product, variant = "default", priority = false }: 
 
   return (
     <Card hover className="flex flex-col h-full group relative">
-      <div className="relative aspect-square overflow-hidden rounded-t-xl bg-gray-50">
-        <Link href={`/products/${product.id}`} className="block relative" aria-label={`View ${product.name}`}>
+      <div className="relative aspect-square overflow-hidden rounded-t-xl bg-[#F7EDE8]">
+        <Link href={`/products/${product.id}`} className="absolute inset-0" aria-label={`View ${product.name}`}>
           {product.images[0] && !imageError && (
             <Image
               src={product.images[0]}
@@ -99,10 +99,10 @@ export function ProductCard({ product, variant = "default", priority = false }: 
 
           <div className="absolute top-3 left-3 right-3 flex justify-between">
             {product.isBestSeller && (
-              <span className="bg-[#1A1A2E] text-white text-xs font-medium px-2 py-1 rounded">Best Seller</span>
+              <span className="bg-[#8E1F2F] text-white text-xs font-medium px-2 py-1 rounded">Best Seller</span>
             )}
             {product.isNew && (
-              <span className="bg-[#D4A574] text-white text-xs font-medium px-2 py-1 rounded">New</span>
+              <span className="bg-[#8C6A1F] text-white text-xs font-medium px-2 py-1 rounded">New</span>
             )}
             {product.discount > 0 && (
               <span className="bg-red-500 text-white text-xs font-medium px-2 py-1 rounded">{product.discount}% OFF</span>
@@ -130,7 +130,7 @@ export function ProductCard({ product, variant = "default", priority = false }: 
         <div className="absolute bottom-3 left-3 right-3 flex gap-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300 translate-y-2 group-hover:translate-y-0">
           <Link
             href={`/products/${product.id}`}
-            className="flex-1 bg-white text-[#1A1A2E] py-2 px-3 rounded-lg text-sm font-medium text-center hover:bg-[#F5F0E8] transition-colors shadow-md"
+            className="flex-1 bg-white text-[#2A1518] py-2 px-3 rounded-lg text-sm font-medium text-center hover:bg-[#F7EDE8] transition-colors shadow-md"
           >
             Quick View
           </Link>
@@ -138,9 +138,9 @@ export function ProductCard({ product, variant = "default", priority = false }: 
       </div>
 
       <div className="flex-1 flex flex-col p-4">
-        <p className="text-xs font-medium text-[#D4A574] uppercase tracking-wider mb-1">{product.category}</p>
+        <p className="text-xs font-medium text-[#8C6A1F] uppercase tracking-wider mb-1">{product.category}</p>
         <Link href={`/products/${product.id}`}>
-          <h3 className="font-semibold text-[#1A1A2E] line-clamp-2 mb-2 group-hover:text-[#D4A574] transition-colors">{product.name}</h3>
+          <h3 className="font-semibold text-[#2A1518] line-clamp-2 mb-2 group-hover:text-[#8E1F2F] transition-colors">{product.name}</h3>
         </Link>
 
         <div className="flex items-center gap-2 mb-2">
@@ -152,7 +152,7 @@ export function ProductCard({ product, variant = "default", priority = false }: 
         </div>
 
         <div className="flex items-center gap-3 mb-4">
-          <span className="text-lg font-bold text-[#1A1A2E]">{formatPrice(product.price)}</span>
+          <span className="text-lg font-bold text-[#2A1518]">{formatPrice(product.price)}</span>
           {product.originalPrice > product.price && (
             <span className="text-sm text-gray-400 line-through">{formatPrice(product.originalPrice)}</span>
           )}

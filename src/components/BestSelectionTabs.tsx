@@ -20,8 +20,8 @@ export function BestSelectionTabs({ bestSellers, trending }: { bestSellers: Prod
             className={classNames(
               "px-6 py-2.5 rounded-full text-sm font-medium capitalize transition-all border",
               tab === t
-                ? "bg-[#1A1A2E] text-white border-[#1A1A2E]"
-                : "bg-white text-[#1A1A2E] border-gray-200 hover:border-[#D4A574]"
+                ? "bg-[#2A1518] text-white border-[#2A1518]"
+                : "bg-white text-[#2A1518] border-gray-200 hover:border-[#C9A227]"
             )}
           >
             {t}

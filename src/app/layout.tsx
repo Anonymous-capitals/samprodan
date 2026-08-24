@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Inter } from "next/font/google";
+import { Rozha_One, Mukta, Tiro_Bangla } from "next/font/google";
 import "./globals.css";
 import { CartProvider } from "@/components/CartProvider";
 import { WishlistProvider } from "@/components/WishlistProvider";
@@ -8,9 +8,24 @@ import { Footer } from "@/components/Footer";
 import { CartDrawer } from "@/components/CartDrawer";
 import { COMPANY_INFO } from "@/types";
 
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-inter",
+const rozha = Rozha_One({
+  subsets: ["latin", "latin-ext"],
+  weight: "400",
+  variable: "--font-rozha",
+  display: "swap",
+});
+
+const mukta = Mukta({
+  subsets: ["latin", "latin-ext"],
+  weight: ["300", "400", "500", "600", "700"],
+  variable: "--font-mukta",
+  display: "swap",
+});
+
+const tiroBangla = Tiro_Bangla({
+  subsets: ["bengali", "latin"],
+  weight: "400",
+  variable: "--font-tiro-bangla",
   display: "swap",
 });
 
@@ -54,7 +69,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#1A1A2E",
+  themeColor: "#2A1518",
   width: "device-width",
   initialScale: 1,
   maximumScale: 5,
@@ -62,12 +77,11 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${inter.variable} h-full antialiased`}>
+    <html lang="en" className={`${rozha.variable} ${mukta.variable} ${tiroBangla.variable} h-full antialiased`}>
       <head>
-        <link rel="preconnect" href="https://images.unsplash.com" />
-        <link rel="dns-prefetch" href="https://images.unsplash.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
       </head>
-      <body className="min-h-full flex flex-col bg-white text-[#1A1A2E]">
+      <body className="min-h-full flex flex-col bg-white text-[#2A1518]">
         <CartProvider>
           <WishlistProvider>
             <Header />

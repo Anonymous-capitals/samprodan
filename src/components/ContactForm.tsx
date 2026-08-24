@@ -19,7 +19,7 @@ export function ContactForm() {
 
   return (
     <form onSubmit={submit} className="card p-8 space-y-5" aria-label="Booking enquiry form">
-      <h2 className="text-xl font-semibold text-[#1A1A2E]">Send a Booking Enquiry</h2>
+      <h2 className="text-xl font-semibold text-[#2A1518]">Send a Booking Enquiry</h2>
       <Input label="Your Name" value={name} onChange={(e) => setName(e.target.value)} required placeholder="Enter your name" />
       <Input label="Phone Number" type="tel" value={phone} onChange={(e) => setPhone(e.target.value)} required placeholder="Your phone number" />
       <Textarea

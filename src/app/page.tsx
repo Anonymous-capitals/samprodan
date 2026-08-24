@@ -9,22 +9,22 @@ import { COMPANY_INFO } from "@/types";
 const chips = ["Traditional", "Jewelry", "Wedding", "Accessories", "Celebration", "Decor", "Exclusive"];
 
 const weddingCategories = [
-  { name: "Bride's Mukut", tagline: "The Crown of a Bengali Bride", slug: "mukut", image: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=400&h=500&fit=crop&auto=format&q=80" },
-  { name: "Groom's Topor", tagline: "Where Craft Meets Ceremony", slug: "topor", image: "https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=400&h=500&fit=crop&auto=format&q=80" },
-  { name: "Gachkouto", tagline: "Made for Moments That Matter", slug: "gachkouto", image: "https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=400&h=500&fit=crop&auto=format&q=80" },
-  { name: "Punya Kulo", tagline: "Every Kulo Tells a Story", slug: "punya-kulo", image: "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=400&h=500&fit=crop&auto=format&q=80" },
-  { name: "Borondala", tagline: "Bodhu Boron", slug: "borondala", image: "https://images.unsplash.com/photo-1571513722275-4b41940f54b8?w=400&h=500&fit=crop&auto=format&q=80" },
-  { name: "Panpata", tagline: "Honouring the Ritual of First Sight", slug: "panpata", image: "https://images.unsplash.com/photo-1519741497674-611481863552?w=400&h=500&fit=crop&auto=format&q=80" },
-  { name: "Dorpon", tagline: "The Mirror of New Beginnings", slug: "dorpon", image: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=400&h=500&fit=crop&auto=format&q=80" },
-  { name: "Tottosuchi", tagline: "The Tradition Behind Every Totto", slug: "tottosuchi", image: "https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=400&h=500&fit=crop&auto=format&q=80" },
+  { name: "Bride's Mukut", tagline: "The Crown of a Bengali Bride", slug: "mukut", image: "/images/categories/mukut.jpg" },
+  { name: "Groom's Topor", tagline: "Where Craft Meets Ceremony", slug: "topor", image: "/images/categories/topor.jpg" },
+  { name: "Gachkouto", tagline: "Made for Moments That Matter", slug: "gachkouto", image: "/images/categories/gachkouto.jpg" },
+  { name: "Punya Kulo", tagline: "Every Kulo Tells a Story", slug: "punya-kulo", image: "/images/categories/punya-kulo.jpg" },
+  { name: "Borondala", tagline: "Bodhu Boron", slug: "borondala", image: "/images/categories/borondala.jpg" },
+  { name: "Panpata", tagline: "Honouring the Ritual of First Sight", slug: "panpata", image: "/images/categories/panpata.jpg" },
+  { name: "Dorpon", tagline: "The Mirror of New Beginnings", slug: "dorpon", image: "/images/categories/dorpon.jpg" },
+  { name: "Tottosuchi", tagline: "The Tradition Behind Every Totto", slug: "tottosuchi", image: "/images/categories/tottosuchi.jpg" },
 ];
 
 const reels = [
-  { label: "Mukut", slug: "mukut", image: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=300&h=520&fit=crop&auto=format&q=80" },
-  { label: "Panpata", slug: "panpata", image: "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=300&h=520&fit=crop&auto=format&q=80" },
-  { label: "Gachkouto", slug: "gachkouto", image: "https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=300&h=520&fit=crop&auto=format&q=80" },
-  { label: "Vivaah Essentials", slug: "vivaah-essentials", image: "https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=300&h=520&fit=crop&auto=format&q=80" },
-  { label: "Punya Kulo", slug: "punya-kulo", image: "https://images.unsplash.com/photo-1571513722275-4b41940f54b8?w=300&h=520&fit=crop&auto=format&q=80" },
+  { label: "Mukut", slug: "mukut", image: "/images/reels/mukut.jpg" },
+  { label: "Panpata", slug: "panpata", image: "/images/reels/panpata.jpg" },
+  { label: "Gachkouto", slug: "gachkouto", image: "/images/reels/gachkouto.jpg" },
+  { label: "Vivaah Essentials", slug: "vivaah-essentials", image: "/images/reels/vivaah-essentials.jpg" },
+  { label: "Punya Kulo", slug: "punya-kulo", image: "/images/reels/punya-kulo.jpg" },
 ];
 
 export default function Home() {
@@ -37,11 +37,11 @@ export default function Home() {
       <HeroSlider />
 
       {/* Stats */}
-      <section className="bg-[#1A1A2E] py-10">
+      <section className="bg-[#2A1518] py-10">
         <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 sm:grid-cols-3 gap-8 text-center">
-          <div><p className="text-3xl font-bold text-[#D4A574]">50K+</p><p className="text-white/80 mt-1">People Trust Us</p></div>
-          <div><p className="text-3xl font-bold text-[#D4A574]">Free</p><p className="text-white/80 mt-1">Delivery For All Orders</p></div>
-          <div><p className="text-3xl font-bold text-[#D4A574]">1000+</p><p className="text-white/80 mt-1">Verified Skilled Artists</p></div>
+          <div><p className="text-3xl font-bold text-[#8C6A1F]">50K+</p><p className="text-white/80 mt-1">People Trust Us</p></div>
+          <div><p className="text-3xl font-bold text-[#8C6A1F]">Free</p><p className="text-white/80 mt-1">Delivery For All Orders</p></div>
+          <div><p className="text-3xl font-bold text-[#8C6A1F]">1000+</p><p className="text-white/80 mt-1">Verified Skilled Artists</p></div>
         </div>
       </section>
 
@@ -50,7 +50,7 @@ export default function Home() {
         <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex gap-4 overflow-x-auto pb-2 snap-x">
             {chips.map((chip) => (
-              <Link key={chip} href={`/collections/${chip.toLowerCase()}`} className="flex-shrink-0 snap-start px-6 py-3 rounded-full border border-gray-200 text-sm font-medium text-[#1A1A2E] hover:bg-[#F5F0E8] hover:border-[#D4A574] transition-all">
+              <Link key={chip} href={`/collections/${chip.toLowerCase()}`} className="flex-shrink-0 snap-start px-6 py-3 rounded-full border border-gray-200 text-sm font-medium text-[#2A1518] hover:bg-[#F7EDE8] hover:border-[#C9A227] transition-all">
                 {chip}
               </Link>
             ))}
@@ -59,9 +59,10 @@ export default function Home() {
       </section>
 
       {/* Our Best Selection */}
-      <section className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <section className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
         <div className="text-center mb-10">
-          <h2 className="text-3xl font-bold text-[#1A1A2E]">Our Best Selection</h2>
+          <p className="font-bengali text-[#8E1F2F] text-lg mb-1">শ্রেষ্ঠ নির্বাচন</p>
+          <h2 className="text-3xl sm:text-4xl text-[#2A1518]">Our Best Selection</h2>
         </div>
         <BestSelectionTabs bestSellers={getBestSellers()} trending={getTrending()} />
         <div className="text-center mt-10">
@@ -70,16 +71,19 @@ export default function Home() {
       </section>
 
       {/* Reels */}
-      <section className="bg-[#F5F0E8] py-12">
+      <section className="bg-[#F7EDE8] py-14 sm:py-16">
         <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-bold text-center text-[#1A1A2E] mb-10">#ReelSeDilTak</h2>
+          <div className="text-center mb-10">
+            <p className="font-bengali text-[#8E1F2F] text-lg mb-1">আমাদের গল্প</p>
+            <h2 className="text-3xl sm:text-4xl text-[#2A1518]">#ReelSeDilTak</h2>
+          </div>
           <div className="flex gap-5 overflow-x-auto pb-2 snap-x">
             {reels.map((reel) => (
               <Link key={reel.slug} href={`/collections/${reel.slug}`} className="group relative flex-shrink-0 w-56 h-96 rounded-2xl overflow-hidden snap-start">
                 <Image src={reel.image} alt={reel.label} fill className="object-cover group-hover:scale-105 transition-transform duration-500" sizes="224px" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
                 <span className="absolute bottom-16 left-4 right-4 text-white font-semibold">{reel.label}</span>
-                <span className="absolute bottom-5 left-4 bg-white text-[#1A1A2E] text-sm font-medium px-4 py-2 rounded-full">Shop Now</span>
+                <span className="absolute bottom-5 left-4 bg-white text-[#2A1518] text-sm font-medium px-4 py-2 rounded-full">Shop Now</span>
               </Link>
             ))}
           </div>
@@ -87,14 +91,17 @@ export default function Home() {
       </section>
 
       {/* Everything for Your Wedding */}
-      <section className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <h2 className="text-3xl font-bold text-center text-[#1A1A2E] mb-12">Everything for Your Wedding</h2>
+      <section className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
+        <div className="text-center mb-12">
+          <p className="font-bengali text-[#8E1F2F] text-lg mb-1">বিবাহের সব সামগ্রী</p>
+          <h2 className="text-3xl sm:text-4xl text-[#2A1518]">Everything for Your Wedding</h2>
+        </div>
         <ul className="grid grid-cols-2 md:grid-cols-4 gap-6">
           {weddingCategories.map((cat) => (
             <li key={cat.name}>
               <Link href={`/collections/${cat.slug}`} className="group block relative rounded-2xl overflow-hidden aspect-[4/5]">
                 <Image src={cat.image} alt={cat.name} fill className="object-cover group-hover:scale-105 transition-transform duration-500" sizes="(max-width: 768px) 50vw, 25vw" />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#1A1A2E]/85 via-[#1A1A2E]/20 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#2A1518]/85 via-[#2A1518]/20 to-transparent" />
                 <div className="absolute bottom-0 left-0 right-0 p-4 text-center">
                   <p className="text-white/70 text-xs italic">{cat.tagline}</p>
                   <hr className="border-white/30 my-2 w-10 mx-auto" />
@@ -107,7 +114,7 @@ export default function Home() {
       </section>
 
       {/* Save Bengal's Art */}
-      <section className="bg-gradient-to-r from-[#1A1A2E] to-[#2A2A3E] py-16">
+      <section className="bg-gradient-to-r from-[#2A1518] to-[#3D2024] py-16">
         <div className="max-w-4xl mx-auto px-4 text-center">
           <h2 className="text-2xl md:text-3xl font-bold text-white leading-snug">Their art is the heartbeat of Bengal — don&apos;t let it fade away.</h2>
           <Link href="/contact" className="inline-block mt-8 btn-primary">Support Bengal&apos;s Artisans</Link>
@@ -115,10 +122,11 @@ export default function Home() {
       </section>
 
       {/* Her Day, Her Mukut */}
-      <section className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <section className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
         <div className="mb-10">
-          <h2 className="text-3xl font-bold text-[#1A1A2E]">Her Day, Her Mukut</h2>
-          <p className="text-gray-600 mt-2">More than an ornament — it&apos;s the emotion of becoming a bride.</p>
+          <p className="font-bengali text-[#8E1F2F] text-lg mb-1">তার দিন, তার মুকুট</p>
+          <h2 className="text-3xl sm:text-4xl text-[#2A1518]">Her Day, Her Mukut</h2>
+          <p className="text-[#6B5350] mt-2 max-w-2xl">More than an ornament — it&apos;s the emotion of becoming a bride.</p>
         </div>
         <ProductRow products={mukut} />
         <div className="text-center mt-10">
@@ -127,24 +135,26 @@ export default function Home() {
       </section>
 
       {/* Steal the Deal */}
-      <section className="bg-[#F5F0E8] py-12">
+      <section className="bg-[#F7EDE8] py-14 sm:py-16">
         <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="mb-10 text-center">
-            <h2 className="text-3xl font-bold text-[#1A1A2E]">Steal the Deal</h2>
-            <p className="text-gray-600 mt-2 max-w-2xl mx-auto">Don&apos;t miss out on our hottest offers! Exclusive discounts and limited-time deals on your favourite picks.</p>
+            <p className="font-bengali text-[#8E1F2F] text-lg mb-1">আজকের দাম</p>
+            <h2 className="text-3xl sm:text-4xl text-[#2A1518]">Steal the Deal</h2>
+            <p className="text-[#6B5350] mt-2 max-w-2xl mx-auto">Don&apos;t miss out on our hottest offers! Exclusive discounts and limited-time deals on your favourite picks.</p>
           </div>
           <ProductRow products={deals} />
         </div>
       </section>
 
       {/* For Your Forever */}
-      <section className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <section className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
         <div className="text-center mb-10">
-          <h2 className="text-3xl font-bold text-[#1A1A2E]"><span className="text-[#D4A574]">卍</span> For Your Forever! <span className="text-[#D4A574]">卍</span></h2>
-          <p className="text-gray-600 mt-2">From one artisan&apos;s hand to another&apos;s heart — crafted to bless your special day.</p>
+          <p className="font-bengali text-[#8E1F2F] text-lg mb-1">শুভ বিবাহ</p>
+          <h2 className="text-3xl sm:text-4xl text-[#2A1518]"><span className="text-[#8E1F2F]">卍</span> For Your Forever! <span className="text-[#8E1F2F]">卍</span></h2>
+          <p className="text-[#6B5350] mt-2">From one artisan&apos;s hand to another&apos;s heart — crafted to bless your special day.</p>
         </div>
         <ProductRow products={forever} />
-        <div className="mt-14 rounded-3xl bg-[#1A1A2E] py-14 px-6 text-center">
+        <div className="mt-14 rounded-3xl bg-[#2A1518] py-14 px-6 text-center">
           <h2 className="text-2xl md:text-3xl font-bold text-white">Need Help Choosing? Talk to Us</h2>
           <p className="text-white/70 mt-3 max-w-xl mx-auto">Call or WhatsApp us at +91 {COMPANY_INFO.phone} — we&apos;ll help you pick the perfect pieces for your big day.</p>
           <div className="flex flex-wrap justify-center gap-4 mt-8">

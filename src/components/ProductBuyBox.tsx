@@ -25,7 +25,7 @@ export function ProductBuyBox({ product }: { product: Product }) {
     <div className="space-y-5">
       {product.variants && product.variants.length > 0 && (
         <div>
-          <p className="text-sm font-medium text-[#1A1A2E] mb-2">Size / Variant</p>
+          <p className="text-sm font-medium text-[#2A1518] mb-2">Size / Variant</p>
           <div className="flex flex-wrap gap-2">
             {product.variants.map((v) => (
               <button
@@ -34,7 +34,7 @@ export function ProductBuyBox({ product }: { product: Product }) {
                 aria-pressed={variantId === v.id}
                 disabled={v.stock === 0}
                 className={`px-4 py-2 rounded-lg border text-sm transition-all disabled:opacity-40 ${
-                  variantId === v.id ? "border-[#D4A574] bg-[#F5F0E8] font-medium" : "border-gray-200 hover:border-gray-400"
+                  variantId === v.id ? "border-[#C9A227] bg-[#F7EDE8] font-medium" : "border-gray-200 hover:border-gray-400"
                 }`}
               >
                 {v.name} — {formatPrice(v.price)}
@@ -46,11 +46,11 @@ export function ProductBuyBox({ product }: { product: Product }) {
 
       <div className="flex items-center gap-4">
         <div className="flex items-center border border-gray-200 rounded-lg">
-          <button onClick={() => setQty((q) => Math.max(1, q - 1))} className="px-4 py-2.5 text-lg text-gray-600 hover:text-[#D4A574]" aria-label="Decrease quantity">−</button>
+          <button onClick={() => setQty((q) => Math.max(1, q - 1))} className="px-4 py-2.5 text-lg text-gray-600 hover:text-[#8C6A1F]" aria-label="Decrease quantity">−</button>
           <span className="w-10 text-center font-medium">{qty}</span>
-          <button onClick={() => setQty((q) => q + 1)} className="px-4 py-2.5 text-lg text-gray-600 hover:text-[#D4A574]" aria-label="Increase quantity">+</button>
+          <button onClick={() => setQty((q) => q + 1)} className="px-4 py-2.5 text-lg text-gray-600 hover:text-[#8C6A1F]" aria-label="Increase quantity">+</button>
         </div>
-        <span className="text-sm text-gray-500">Total: <strong className="text-[#1A1A2E] text-base">{formatPrice(total)}</strong></span>
+        <span className="text-sm text-gray-500">Total: <strong className="text-[#2A1518] text-base">{formatPrice(total)}</strong></span>
       </div>
 
       <div className="flex flex-col sm:flex-row gap-3">
@@ -61,7 +61,7 @@ export function ProductBuyBox({ product }: { product: Product }) {
           Book on WhatsApp
         </a>
       </div>
-      <a href={`tel:+91${COMPANY_INFO.phone}`} className="block text-center text-sm text-gray-500 hover:text-[#D4A574]">
+      <a href={`tel:+91${COMPANY_INFO.phone}`} className="block text-center text-sm text-gray-500 hover:text-[#8C6A1F]">
         Or call us to book: +91 {COMPANY_INFO.phone}
       </a>
     </div>

@@ -1,0 +1,280 @@
+- generic [active] [ref=f7e1]:
+  - banner [ref=f7e2]:
+    - generic [ref=f7e3]: "Free Delivery On All Orders • Flat 5% Off — Code: FLAT05"
+    - navigation "Main navigation" [ref=f7e4]:
+      - generic [ref=f7e6]:
+        - link "Sampradan Home" [ref=f7e7] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f7e8]: Sampradan
+          - generic [ref=f7e9]: Bridal & Wedding
+        - generic [ref=f7e10]:
+          - link "Home" [ref=f7e11] [cursor=pointer]:
+            - /url: /
+          - link "Mukut" [ref=f7e12] [cursor=pointer]:
+            - /url: /collections/mukut
+          - link "Topor" [ref=f7e13] [cursor=pointer]:
+            - /url: /collections/topor
+          - link "Gachkouto" [ref=f7e14] [cursor=pointer]:
+            - /url: /collections/gachkouto
+          - link "Punya Kulo" [ref=f7e15] [cursor=pointer]:
+            - /url: /collections/punya-kulo
+          - link "Borondala" [ref=f7e16] [cursor=pointer]:
+            - /url: /collections/borondala
+          - link "Panpata" [ref=f7e17] [cursor=pointer]:
+            - /url: /collections/panpata
+          - link "Vivaah Essentials" [ref=f7e18] [cursor=pointer]:
+            - /url: /collections/vivaah-essentials
+        - generic [ref=f7e19]:
+          - button "Search" [ref=f7e20]
+          - link "Wishlist (0 items)" [ref=f7e23] [cursor=pointer]:
+            - /url: /wishlist
+          - button "Shopping cart (0 items)" [ref=f7e26]
+          - link "Book Now" [ref=f7e29] [cursor=pointer]:
+            - /url: https://wa.me/919339414144
+  - main [ref=f7e32]:
+    - generic [ref=f7e33]:
+      - navigation "Breadcrumb" [ref=f7e34]:
+        - link "Home" [ref=f7e35] [cursor=pointer]:
+          - /url: /
+        - text: /
+        - link "topor" [ref=f7e36] [cursor=pointer]:
+          - /url: /collections/topor
+        - text: /Regal Sholapith Topor for Groom (14 inch X 24 inch)
+      - generic [ref=f7e37]:
+        - generic [ref=f7e38]:
+          - generic [ref=f7e39]:
+            - img "Regal Sholapith Topor for Groom (14 inch X 24 inch)" [ref=f7e40]
+            - generic [ref=f7e41]: 21% OFF
+          - generic [ref=f7e42]:
+            - img "Regal Sholapith Topor for Groom (14 inch X 24 inch) view 1" [ref=f7e44]
+            - img "Regal Sholapith Topor for Groom (14 inch X 24 inch) view 2" [ref=f7e46]
+        - generic [ref=f7e47]:
+          - paragraph [ref=f7e48]: topor
+          - heading "Regal Sholapith Topor for Groom (14 inch X 24 inch)" [level=1] [ref=f7e49]
+          - generic [ref=f7e50]: 5.0 (24 reviews)
+          - generic [ref=f7e63]:
+            - generic [ref=f7e64]: ₹1,349
+            - generic [ref=f7e65]: ₹1,699
+            - generic [ref=f7e66]: Save ₹350
+          - paragraph [ref=f7e67]: Handcrafted traditional Bengali groom's topor in premium sholapith with intricate detailing.
+          - paragraph [ref=f7e68]: ✓ In Stock — Free Delivery
+          - generic [ref=f7e70]:
+            - generic [ref=f7e71]:
+              - paragraph [ref=f7e72]: Size / Variant
+              - generic [ref=f7e73]:
+                - button "Standard (14\" x 24\") — ₹1,349" [pressed] [ref=f7e74]
+                - button "Large (16\" x 26\") — ₹1,599" [ref=f7e75]
+            - generic [ref=f7e76]:
+              - generic [ref=f7e77]:
+                - button "Decrease quantity" [ref=f7e78]: −
+                - generic [ref=f7e79]: "1"
+                - button "Increase quantity" [ref=f7e80]: +
+              - generic [ref=f7e81]:
+                - text: "Total:"
+                - strong [ref=f7e82]: ₹1,349
+            - generic [ref=f7e83]:
+              - button "Add to Cart" [ref=f7e84]
+              - link "Book on WhatsApp" [ref=f7e85] [cursor=pointer]:
+                - /url: https://wa.me/919339414144?text=Namaskar%20Sampradan!%20I%20want%20to%20book%2Forder%3A%0A%0A%E2%80%A2%20Regal%20Sholapith%20Topor%20for%20Groom%20(14%20inch%20X%2024%20inch)%20(Standard%20(14%22%20x%2024%22))%0A%E2%80%A2%20Quantity%3A%201%0A%E2%80%A2%20Total%3A%20%E2%82%B91%2C349%0A%0APlease%20confirm%20availability.
+            - 'link "Or call us to book: +91 9339414144" [ref=f7e86] [cursor=pointer]':
+              - /url: tel:+919339414144
+      - generic [ref=f7e87]:
+        - heading "You May Also Like" [level=2] [ref=f7e88]
+        - generic [ref=f7e89]:
+          - generic [ref=f7e90]:
+            - generic [ref=f7e91]:
+              - link "View Classic Handcrafted Bengali Topor (14 inch X 24 inch)" [ref=f7e92] [cursor=pointer]:
+                - /url: /products/classic-handcrafted-bengali-topor
+                - img "Classic Handcrafted Bengali Topor (14 inch X 24 inch)" [ref=f7e93]
+                - generic [ref=f7e94]:
+                  - generic [ref=f7e95]: Best Seller
+                  - generic [ref=f7e96]: 20% OFF
+                - button "Add to wishlist" [ref=f7e97]
+              - link "Quick View" [ref=f7e101] [cursor=pointer]:
+                - /url: /products/classic-handcrafted-bengali-topor
+            - generic [ref=f7e102]:
+              - paragraph [ref=f7e103]: topor
+              - link [ref=f7e104] [cursor=pointer]:
+                - /url: /products/classic-handcrafted-bengali-topor
+                - heading "Classic Handcrafted Bengali Topor (14 inch X 24 inch)" [level=3] [ref=f7e105]
+              - generic [ref=f7e107]:
+                - generic [ref=f7e110]: "4.9"
+                - generic [ref=f7e111]: (27)
+              - generic [ref=f7e112]:
+                - generic [ref=f7e113]: ₹1,199
+                - generic [ref=f7e114]: ₹1,499
+              - button "Add Classic Handcrafted Bengali Topor (14 inch X 24 inch) to cart" [ref=f7e116]: Add to Cart
+          - generic [ref=f7e117]:
+            - generic [ref=f7e118]:
+              - link "View Royal White Topor for Groom" [ref=f7e119] [cursor=pointer]:
+                - /url: /products/royal-white-topor-groom
+                - img "Royal White Topor for Groom" [ref=f7e120]
+                - generic [ref=f7e121]:
+                  - generic [ref=f7e122]: New
+                  - generic [ref=f7e123]: 23% OFF
+                - button "Add to wishlist" [ref=f7e124]
+              - link "Quick View" [ref=f7e128] [cursor=pointer]:
+                - /url: /products/royal-white-topor-groom
+            - generic [ref=f7e129]:
+              - paragraph [ref=f7e130]: topor
+              - link [ref=f7e131] [cursor=pointer]:
+                - /url: /products/royal-white-topor-groom
+                - heading "Royal White Topor for Groom" [level=3] [ref=f7e132]
+              - generic [ref=f7e134]:
+                - generic [ref=f7e137]: "4.7"
+                - generic [ref=f7e138]: (11)
+              - generic [ref=f7e139]:
+                - generic [ref=f7e140]: ₹999
+                - generic [ref=f7e141]: ₹1,299
+              - button "Add Royal White Topor for Groom to cart" [ref=f7e143]: Add to Cart
+          - generic [ref=f7e144]:
+            - generic [ref=f7e145]:
+              - link "View Golden Touch Mukut Bengali Bride" [ref=f7e146] [cursor=pointer]:
+                - /url: /products/golden-touch-mukut-bengali-bride
+                - img "Golden Touch Mukut Bengali Bride" [ref=f7e147]
+                - generic [ref=f7e148]: 6% OFF
+                - button "Add to wishlist" [ref=f7e150]
+              - link "Quick View" [ref=f7e154] [cursor=pointer]:
+                - /url: /products/golden-touch-mukut-bengali-bride
+            - generic [ref=f7e155]:
+              - paragraph [ref=f7e156]: mukut
+              - link [ref=f7e157] [cursor=pointer]:
+                - /url: /products/golden-touch-mukut-bengali-bride
+                - heading "Golden Touch Mukut Bengali Bride" [level=3] [ref=f7e158]
+              - generic [ref=f7e160]:
+                - generic [ref=f7e163]: "4.8"
+                - generic [ref=f7e164]: (18)
+              - generic [ref=f7e165]:
+                - generic [ref=f7e166]: ₹949
+                - generic [ref=f7e167]: ₹999
+              - button "Add Golden Touch Mukut Bengali Bride to cart" [ref=f7e169]: Add to Cart
+          - generic [ref=f7e170]:
+            - generic [ref=f7e171]:
+              - link "View Royal Classic Bridal Crown" [ref=f7e172] [cursor=pointer]:
+                - /url: /products/royal-classic-bridal-crown
+                - img "Royal Classic Bridal Crown" [ref=f7e173]
+                - generic [ref=f7e174]:
+                  - generic [ref=f7e175]: Best Seller
+                  - generic [ref=f7e176]: 26% OFF
+                - button "Add to wishlist" [ref=f7e177]
+              - link "Quick View" [ref=f7e181] [cursor=pointer]:
+                - /url: /products/royal-classic-bridal-crown
+            - generic [ref=f7e182]:
+              - paragraph [ref=f7e183]: mukut
+              - link [ref=f7e184] [cursor=pointer]:
+                - /url: /products/royal-classic-bridal-crown
+                - heading "Royal Classic Bridal Crown" [level=3] [ref=f7e185]
+              - generic [ref=f7e187]:
+                - generic [ref=f7e190]: "4.9"
+                - generic [ref=f7e191]: (31)
+              - generic [ref=f7e192]:
+                - generic [ref=f7e193]: ₹749
+                - generic [ref=f7e194]: ₹999
+              - button "Add Royal Classic Bridal Crown to cart" [ref=f7e196]: Add to Cart
+      - generic [ref=f7e197]:
+        - heading "Have questions about this product?" [level=2] [ref=f7e198]
+        - paragraph [ref=f7e199]: Call or WhatsApp us at +91 9339414144 — we're happy to help.
+        - link "Ask on WhatsApp" [ref=f7e200] [cursor=pointer]:
+          - /url: https://wa.me/919339414144?text=Namaskar!%20I%20have%20a%20question%20about%3A%20Regal%20Sholapith%20Topor%20for%20Groom%20(14%20inch%20X%2024%20inch)
+  - contentinfo [ref=f7e201]:
+    - generic [ref=f7e202]:
+      - generic [ref=f7e203]:
+        - generic [ref=f7e204]:
+          - link "Sampradan Home" [ref=f7e205] [cursor=pointer]:
+            - /url: /
+            - text: Sampradan
+            - generic [ref=f7e206]: ॥ সম্প্রদান ॥
+          - paragraph [ref=f7e207]: Handcrafted Bengali wedding essentials — Mukut, Topor, Gachkouto, and more. Preserving traditions, one masterpiece at a time.
+          - generic [ref=f7e208]:
+            - generic [ref=f7e209]: Barui Para, Ambika Kalna, Burdwan, 713409
+            - link "sampradan.kalna@gmail.com" [ref=f7e217] [cursor=pointer]:
+              - /url: mailto:sampradan.kalna@gmail.com
+            - link "+91 9339414144" [ref=f7e221] [cursor=pointer]:
+              - /url: tel:9339414144
+          - generic [ref=f7e222]:
+            - link "Facebook" [ref=f7e223] [cursor=pointer]:
+              - /url: https://www.facebook.com/p/সাম্প্রদানSampradan-61591231862613/
+            - link "Instagram" [ref=f7e226] [cursor=pointer]:
+              - /url: https://www.instagram.com/sampra.dan
+            - link "WhatsApp" [ref=f7e229] [cursor=pointer]:
+              - /url: https://wa.me/919339414144
+        - generic [ref=f7e232]:
+          - heading "Shop" [level=3] [ref=f7e233]
+          - navigation "Shop links" [ref=f7e234]:
+            - list [ref=f7e235]:
+              - listitem [ref=f7e236]:
+                - link "All Products" [ref=f7e237] [cursor=pointer]:
+                  - /url: /collections/all
+              - listitem [ref=f7e238]:
+                - link "Bride's Mukut" [ref=f7e239] [cursor=pointer]:
+                  - /url: /collections/mukut
+              - listitem [ref=f7e240]:
+                - link "Groom's Topor" [ref=f7e241] [cursor=pointer]:
+                  - /url: /collections/topor
+              - listitem [ref=f7e242]:
+                - link "Gachkouto" [ref=f7e243] [cursor=pointer]:
+                  - /url: /collections/gachkouto
+              - listitem [ref=f7e244]:
+                - link "Punya Kulo" [ref=f7e245] [cursor=pointer]:
+                  - /url: /collections/punya-kulo
+              - listitem [ref=f7e246]:
+                - link "Wedding Essentials" [ref=f7e247] [cursor=pointer]:
+                  - /url: /collections/vivaah-essentials
+        - generic [ref=f7e248]:
+          - heading "Support" [level=3] [ref=f7e249]
+          - navigation "Support links" [ref=f7e250]:
+            - list [ref=f7e251]:
+              - listitem [ref=f7e252]:
+                - link "Contact Us" [ref=f7e253] [cursor=pointer]:
+                  - /url: /contact
+              - listitem [ref=f7e254]:
+                - link "FAQs" [ref=f7e255] [cursor=pointer]:
+                  - /url: /faq
+              - listitem [ref=f7e256]:
+                - link "Shipping Policy" [ref=f7e257] [cursor=pointer]:
+                  - /url: /shipping
+              - listitem [ref=f7e258]:
+                - link "Return Policy" [ref=f7e259] [cursor=pointer]:
+                  - /url: /returns
+              - listitem [ref=f7e260]:
+                - link "Track Order" [ref=f7e261] [cursor=pointer]:
+                  - /url: /track-order
+        - generic [ref=f7e262]:
+          - heading "Company" [level=3] [ref=f7e263]
+          - navigation "Company links" [ref=f7e264]:
+            - list [ref=f7e265]:
+              - listitem [ref=f7e266]:
+                - link "About Us" [ref=f7e267] [cursor=pointer]:
+                  - /url: /about
+              - listitem [ref=f7e268]:
+                - link "Our Artisans" [ref=f7e269] [cursor=pointer]:
+                  - /url: /artisans
+              - listitem [ref=f7e270]:
+                - link "Blog" [ref=f7e271] [cursor=pointer]:
+                  - /url: /blog
+              - listitem [ref=f7e272]:
+                - link "Careers" [ref=f7e273] [cursor=pointer]:
+                  - /url: /careers
+              - listitem [ref=f7e274]:
+                - link "Press" [ref=f7e275] [cursor=pointer]:
+                  - /url: /press
+      - generic [ref=f7e276]:
+        - paragraph [ref=f7e277]: © 2026 Sampradan. All rights reserved. Crafted with tradition in Kalna, West Bengal.
+        - navigation "Legal links" [ref=f7e278]:
+          - link "Privacy Policy" [ref=f7e279] [cursor=pointer]:
+            - /url: /privacy
+          - link "Terms of Service" [ref=f7e280] [cursor=pointer]:
+            - /url: /terms
+          - link "Refund Policy" [ref=f7e281] [cursor=pointer]:
+            - /url: /refund-policy
+          - link "Cookie Policy" [ref=f7e282] [cursor=pointer]:
+            - /url: /cookies
+  - dialog "Shopping cart" [ref=f7e283]:
+    - generic [ref=f7e284]:
+      - heading "Your Cart" [level=2] [ref=f7e285]
+      - button "Close cart" [ref=f7e286]
+    - generic [ref=f7e289]:
+      - paragraph [ref=f7e292]: Your cart is empty.
+      - link "Start Shopping" [ref=f7e293] [cursor=pointer]:
+        - /url: /collections/all
+  - button "Open Next.js Dev Tools" [ref=f7e299] [cursor=pointer]

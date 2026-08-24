@@ -32,11 +32,11 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
   return (
     <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-10">
       <nav aria-label="Breadcrumb" className="text-sm text-gray-500 mb-6">
-        <Link href="/" className="hover:text-[#D4A574]">Home</Link>
+        <Link href="/" className="hover:text-[#8C6A1F]">Home</Link>
         <span className="mx-2">/</span>
-        <Link href={`/collections/${product.category}`} className="hover:text-[#D4A574] capitalize">{product.category}</Link>
+        <Link href={`/collections/${product.category}`} className="hover:text-[#8C6A1F] capitalize">{product.category}</Link>
         <span className="mx-2">/</span>
-        <span className="text-[#1A1A2E]">{product.name}</span>
+        <span className="text-[#2A1518]">{product.name}</span>
       </nav>
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
@@ -57,8 +57,8 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
         </div>
 
         <div>
-          <p className="text-xs font-medium text-[#D4A574] uppercase tracking-widest mb-2">{product.category}</p>
-          <h1 className="text-3xl font-bold text-[#1A1A2E]">{product.name}</h1>
+          <p className="text-xs font-medium text-[#8C6A1F] uppercase tracking-widest mb-2">{product.category}</p>
+          <h1 className="text-3xl font-bold text-[#2A1518]">{product.name}</h1>
 
           <div className="flex items-center gap-2 mt-3">
             <div className="flex items-center">
@@ -70,7 +70,7 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
           </div>
 
           <div className="flex items-center gap-3 mt-5">
-            <span className="text-3xl font-bold text-[#1A1A2E]">{formatPrice(product.price)}</span>
+            <span className="text-3xl font-bold text-[#2A1518]">{formatPrice(product.price)}</span>
             {product.originalPrice > product.price && (
               <>
                 <span className="text-lg text-gray-400 line-through">{formatPrice(product.originalPrice)}</span>
@@ -97,15 +97,15 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
 
       {related.length > 0 && (
         <section className="mt-20">
-          <h2 className="text-2xl font-bold text-[#1A1A2E] mb-8">You May Also Like</h2>
+          <h2 className="text-2xl font-bold text-[#2A1518] mb-8">You May Also Like</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {related.map((p) => <ProductCard key={p.id} product={p} />)}
           </div>
         </section>
       )}
 
-      <section className="mt-16 rounded-2xl bg-[#F5F0E8] p-8 text-center">
-        <h2 className="text-xl font-semibold text-[#1A1A2E]">Have questions about this product?</h2>
+      <section className="mt-16 rounded-2xl bg-[#F7EDE8] p-8 text-center">
+        <h2 className="text-xl font-semibold text-[#2A1518]">Have questions about this product?</h2>
         <p className="text-gray-600 mt-2">Call or WhatsApp us at +91 {COMPANY_INFO.phone} — we&apos;re happy to help.</p>
         <a href={`https://wa.me/${COMPANY_INFO.whatsapp}?text=${encodeURIComponent(`Namaskar! I have a question about: ${product.name}`)}`} target="_blank" rel="noopener noreferrer" className="btn-whatsapp inline-flex mt-5">
           Ask on WhatsApp

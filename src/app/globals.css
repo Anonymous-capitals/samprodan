@@ -1,24 +1,29 @@
 @import "tailwindcss";
 
 :root {
-  --color-primary: #D4A574;
-  --color-primary-hover: #C49564;
-  --color-primary-light: #F5F0E8;
-  --color-secondary: #1A1A2E;
-  --color-secondary-light: #2A2A3E;
+  /* Bengali wedding palette: alta red, sindoor, antique gold, shankha ivory */
+  --color-primary: #8E1F2F;
+  --color-primary-hover: #6E1622;
+  --color-primary-light: #F9EFEC;
+  --color-gold: #8C6A1F;
+  --color-gold-bright: #C9A227;
+  --color-secondary: #2A1518;
+  --color-secondary-light: #3D2024;
   --color-accent: #25D366;
   --color-accent-hover: #1DB954;
-  --color-background: #FFFFFF;
-  --color-foreground: #1A1A2E;
-  --color-muted: #F5F0E8;
-  --color-border: #E5E0D6;
-  --color-text-muted: #6B6B6B;
+  --color-background: #FFFDFB;
+  --color-foreground: #2A1518;
+  --color-muted: #F7EDE8;
+  --color-border: #EADFDA;
+  --color-text-muted: #6B5350;
 }
 
 @theme inline {
   --color-primary: var(--color-primary);
   --color-primary-hover: var(--color-primary-hover);
   --color-primary-light: var(--color-primary-light);
+  --color-gold: var(--color-gold);
+  --color-gold-bright: var(--color-gold-bright);
   --color-secondary: var(--color-secondary);
   --color-secondary-light: var(--color-secondary-light);
   --color-accent: var(--color-accent);
@@ -28,8 +33,9 @@
   --color-muted: var(--color-muted);
   --color-border: var(--color-border);
   --color-text-muted: var(--color-text-muted);
-  --font-sans: var(--font-inter);
-  --font-display: var(--font-inter);
+  --font-sans: var(--font-mukta);
+  --font-display: var(--font-rozha);
+  --font-bengali: var(--font-tiro-bangla);
   --breakpoint-xs: 480px;
   --breakpoint-3xl: 1600px;
 }
@@ -47,8 +53,19 @@ html {
 body {
   background: var(--color-background);
   color: var(--color-foreground);
-  font-family: var(--font-inter), system-ui, sans-serif;
+  font-family: var(--font-mukta), system-ui, sans-serif;
   line-height: 1.6;
+}
+
+h1, h2 {
+  font-family: var(--font-rozha), var(--font-mukta), serif;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  text-wrap: balance;
+}
+
+.font-bengali {
+  font-family: var(--font-tiro-bangla), serif;
 }
 
 ::selection {
@@ -102,7 +119,7 @@ input, textarea, select {
 }
 
 .section-title {
-  @apply text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1A1A2E] tracking-tight;
+  @apply text-3xl sm:text-4xl lg:text-5xl text-[#2A1518] tracking-tight;
 }
 
 .section-subtitle {
@@ -110,11 +127,11 @@ input, textarea, select {
 }
 
 .btn-primary {
-  @apply inline-flex items-center justify-center px-6 py-3 bg-[#D4A574] text-white font-medium rounded-lg hover:bg-[#C49564] transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-[#D4A574] focus:ring-offset-2;
+  @apply inline-flex items-center justify-center px-6 py-3 bg-[#8E1F2F] text-white font-medium rounded-lg hover:bg-[#6E1622] transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-[#8E1F2F] focus:ring-offset-2;
 }
 
 .btn-secondary {
-  @apply inline-flex items-center justify-center px-6 py-3 border-2 border-[#D4A574] text-[#D4A574] font-medium rounded-lg hover:bg-[#D4A574] hover:text-white transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-[#D4A574] focus:ring-offset-2;
+  @apply inline-flex items-center justify-center px-6 py-3 border-2 border-[#8E1F2F] text-[#8E1F2F] font-medium rounded-lg hover:bg-[#8E1F2F] hover:text-white transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-[#8E1F2F] focus:ring-offset-2;
 }
 
 .btn-whatsapp {
@@ -122,11 +139,11 @@ input, textarea, select {
 }
 
 .card {
-  @apply bg-white rounded-xl border border-gray-100 shadow-sm hover:shadow-lg hover:-translate-y-1 hover:border-[#D4A574]/30 transition-all duration-300;
+  @apply bg-white rounded-xl border border-[#EADFDA] shadow-sm hover:shadow-lg hover:-translate-y-1 hover:border-[#8E1F2F]/30 transition-all duration-300;
 }
 
 .input {
-  @apply w-full px-4 py-2.5 border border-gray-300 rounded-lg bg-white text-[#1A1A2E] placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-[#D4A574] focus:border-transparent transition-all duration-200;
+  @apply w-full px-4 py-2.5 border border-[#EADFDA] rounded-lg bg-white text-[#2A1518] placeholder:text-[#6B5350] focus:outline-none focus:ring-2 focus:ring-[#8E1F2F] focus:border-transparent transition-all duration-200;
 }
 
 .input-error {
@@ -138,7 +155,7 @@ input, textarea, select {
 }
 
 .badge-gold {
-  @apply bg-[#F5F0E8] text-[#D4A574];
+  @apply bg-[#F7EDE8] text-[#8C6A1F];
 }
 
 .badge-red {
@@ -162,7 +179,7 @@ input, textarea, select {
 }
 
 .focus-visible:focus {
-  @apply outline-none ring-2 ring-[#D4A574] ring-offset-2;
+  @apply outline-none ring-2 ring-[#8E1F2F] ring-offset-2;
 }
 
 @keyframes fade-in {

@@ -36,8 +36,8 @@ export function Header() {
   return (
     <>
       <header className="sticky top-0 z-50">
-        <div className="bg-[#1A1A2E] py-2 px-4 text-center text-xs sm:text-sm text-[#F5F0E8] font-medium tracking-wide">
-          Free Delivery On All Orders <span className="text-[#D4A574] mx-1">•</span> Flat 5% Off — Code: <span className="text-[#D4A574] font-semibold">FLAT05</span>
+        <div className="bg-[#2A1518] py-2 px-4 text-center text-xs sm:text-sm text-[#F7EDE8] font-medium tracking-wide">
+          Free Delivery On All Orders <span className="text-[#E3C766] mx-1">•</span> Flat 5% Off — Code: <span className="text-[#E3C766] font-semibold">FLAT05</span>
         </div>
 
         <nav className="bg-white/90 backdrop-blur-md border-b border-gray-100 shadow-sm" aria-label="Main navigation">
@@ -45,7 +45,7 @@ export function Header() {
             <div className="flex items-center justify-between h-16">
               <button
                 onClick={() => setMenuOpen(true)}
-                className="lg:hidden p-2 -ml-2 text-[#1A1A2E] hover:text-[#D4A574]"
+                className="lg:hidden p-2 -ml-2 text-[#2A1518] hover:text-[#8C6A1F]"
                 aria-label="Open menu"
               >
                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -54,19 +54,19 @@ export function Header() {
               </button>
 
               <Link href="/" className="flex items-baseline gap-2" aria-label="Sampradan Home">
-                <span className="text-xl sm:text-2xl font-bold text-[#1A1A2E] tracking-tight">Sampradan</span>
-                <span className="hidden sm:inline text-[10px] text-[#D4A574] uppercase tracking-[0.2em] font-semibold">Bridal & Wedding</span>
+                <span className="text-2xl sm:text-[1.7rem] text-[#2A1518]" style={{ fontFamily: "var(--font-rozha), serif" }}>Sampradan</span>
+                <span className="hidden xl:inline text-[10px] text-[#8C6A1F] uppercase tracking-[0.2em] font-semibold whitespace-nowrap">Bridal &amp; Wedding</span>
               </Link>
 
-              <div className="hidden lg:flex items-center gap-0.5">
+              <div className="hidden lg:flex items-center gap-0.5 xl:gap-1">
                 {navigation.map((item) => (
                   <Link
                     key={item.name}
                     href={item.href}
-                    className="px-3.5 py-2 text-sm font-medium text-[#1A1A2E]/80 hover:text-[#D4A574] transition-colors relative group whitespace-nowrap"
+                    className="px-2 xl:px-3 py-2 text-[13px] xl:text-sm font-medium text-[#2A1518]/80 hover:text-[#8E1F2F] transition-colors relative group whitespace-nowrap"
                   >
                     {item.name}
-                    <span className="absolute bottom-0.5 left-3.5 right-3.5 h-0.5 bg-[#D4A574] scale-x-0 group-hover:scale-x-100 transition-transform origin-left" />
+                    <span className="absolute bottom-0.5 left-2 right-2 xl:left-3 xl:right-3 h-0.5 bg-[#8E1F2F] scale-x-0 group-hover:scale-x-100 transition-transform origin-left" />
                   </Link>
                 ))}
               </div>
@@ -74,7 +74,7 @@ export function Header() {
               <div className="flex items-center gap-1 sm:gap-2">
                 <button
                   onClick={() => setSearchOpen(true)}
-                  className="p-2.5 text-[#1A1A2E] hover:text-[#D4A574] hover:bg-[#F5F0E8] rounded-full transition-all"
+                  className="p-2.5 text-[#2A1518] hover:text-[#8C6A1F] hover:bg-[#F7EDE8] rounded-full transition-all"
                   aria-label="Search"
                 >
                   <SearchIcon />
@@ -82,7 +82,7 @@ export function Header() {
 
                 <Link
                   href="/wishlist"
-                  className="relative p-2.5 text-[#1A1A2E] hover:text-[#D4A574] hover:bg-[#F5F0E8] rounded-full transition-all"
+                  className="relative p-2.5 text-[#2A1518] hover:text-[#8C6A1F] hover:bg-[#F7EDE8] rounded-full transition-all"
                   aria-label={`Wishlist (${wishlistCount} items)`}
                 >
                   <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -93,7 +93,7 @@ export function Header() {
 
                 <button
                   onClick={() => setCartOpen(true)}
-                  className="relative p-2.5 text-[#1A1A2E] hover:text-[#D4A574] hover:bg-[#F5F0E8] rounded-full transition-all"
+                  className="relative p-2.5 text-[#2A1518] hover:text-[#8C6A1F] hover:bg-[#F7EDE8] rounded-full transition-all"
                   aria-label={`Shopping cart (${cartCount} items)`}
                 >
                   <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -106,7 +106,7 @@ export function Header() {
                   href={`https://wa.me/${COMPANY_INFO.whatsapp}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hidden md:flex items-center gap-2 ml-2 px-5 py-2.5 bg-[#25D366] text-white rounded-full text-sm font-semibold hover:bg-[#1DB954] transition-colors shadow-sm"
+                  className="hidden md:flex items-center gap-2 ml-2 px-4 xl:px-5 py-2.5 bg-[#25D366] text-white rounded-full text-sm font-semibold hover:bg-[#1DB954] transition-colors shadow-sm whitespace-nowrap"
                 >
                   <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.263.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.402h-.004a9.87 9.87 0 01-5.031-1.378 9.86 9.86 0 01-.474-.347l-.047-.041L4.521 7.48a9.87 9.87 0 011.378-5.03 9.87 9.87 0 018.126 1.378 9.87 9.87 0 012.895 7.938 9.87 9.87 0 01-2.135 3.966 9.87 9.87 0 01-4.884 1.352"/></svg>
                   Book Now
@@ -136,9 +136,9 @@ export function Header() {
         role="dialog"
         aria-label="Menu"
       >
-        <div className="flex items-center justify-between p-5 border-b border-gray-100">
-          <span className="text-xl font-bold text-[#1A1A2E]">Sampradan</span>
-          <button onClick={() => setMenuOpen(false)} aria-label="Close menu" className="p-2 text-gray-500 hover:text-[#1A1A2E]">
+        <div className="flex items-center justify-between p-5 border-b border-[#EADFDA]">
+          <span className="text-2xl text-[#2A1518]" style={{ fontFamily: "var(--font-rozha), serif" }}>Sampradan</span>
+          <button onClick={() => setMenuOpen(false)} aria-label="Close menu" className="p-2 text-gray-500 hover:text-[#2A1518]">
             <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
             </svg>
@@ -147,7 +147,7 @@ export function Header() {
 
         <button
           onClick={() => { setMenuOpen(false); setSearchOpen(true); }}
-          className="flex items-center gap-3 mx-5 mt-5 px-4 py-3 bg-[#F5F0E8] rounded-xl text-sm text-gray-500"
+          className="flex items-center gap-3 mx-5 mt-5 px-4 py-3 bg-[#F7EDE8] rounded-xl text-sm text-gray-500"
         >
           <SearchIcon />
           Search products...
@@ -160,7 +160,7 @@ export function Header() {
                 <Link
                   href={item.href}
                   onClick={() => setMenuOpen(false)}
-                  className="block px-4 py-3 rounded-xl text-[15px] font-medium text-[#1A1A2E] hover:bg-[#F5F0E8] hover:text-[#D4A574] transition-colors"
+                  className="block px-4 py-3 rounded-xl text-[15px] font-medium text-[#2A1518] hover:bg-[#F7EDE8] hover:text-[#8C6A1F] transition-colors"
                 >
                   {item.name}
                 </Link>
@@ -189,7 +189,7 @@ export function Header() {
 
 function Badge({ count }: { count: number }) {
   return (
-    <span className="absolute -top-0.5 -right-0.5 bg-[#D4A574] text-white text-[10px] font-bold min-w-[18px] h-[18px] px-1 rounded-full flex items-center justify-center">
+    <span className="absolute -top-0.5 -right-0.5 bg-[#C9A227] text-white text-[10px] font-bold min-w-[18px] h-[18px] px-1 rounded-full flex items-center justify-center">
       {count > 9 ? "9+" : count}
     </span>
   );

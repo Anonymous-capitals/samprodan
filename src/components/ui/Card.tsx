@@ -25,7 +25,7 @@ export const Card = forwardRef<HTMLDivElement, CardProps>(
         className={classNames(
           "bg-white rounded-xl border border-gray-100 shadow-sm",
           "transition-all duration-300",
-          hover && "hover:shadow-lg hover:-translate-y-1 hover:border-[#D4A574]/30",
+          hover && "hover:shadow-lg hover:-translate-y-1 hover:border-[#C9A227]/30",
           paddings[padding],
           className
         )}
@@ -49,7 +49,7 @@ CardHeader.displayName = "CardHeader";
 
 export const CardTitle = forwardRef<HTMLHeadingElement, { className?: string; children: ReactNode }>(
   ({ className, children, ...props }, ref) => (
-    <h3 ref={ref} className={classNames("text-xl font-semibold text-[#1A1A2E]", className)} {...props}>
+    <h3 ref={ref} className={classNames("text-xl font-semibold text-[#2A1518]", className)} {...props}>
       {children}
     </h3>
   )
